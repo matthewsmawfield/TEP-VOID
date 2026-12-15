@@ -34,28 +34,15 @@
     modulated by $\phi$ through a disformal transformation:
 </p>
 
-<div class="equation">
-    \begin{equation}
-    \tilde{g}_{\mu\nu} = A^2(\phi)\,g_{\mu\nu} + B(\mathcal X)\,\nabla_\mu\phi\,\nabla_\nu\phi
+    <div class="equation">
+        \begin{equation}
+        \tilde{g}_{\mu\nu} = -A_{\rm loc}^2(u_{\rm grav})U_\mu U_\nu + A_{\rm loc}^{-2}(u_{\rm grav})A_{\rm sp}^2(u_{\rm drift})\Pi_{\mu\nu} + B_{\rm eff}(u_{\rm grav},\xi_{\rm grav})\bigl[\nabla_\mu\phi\nabla_\nu\phi-(U\cdot\nabla\phi)^2U_\mu U_\nu\bigr]
         \end{equation}
-</div>
+    </div>
 
-<p>
-    where $A^2(\phi)\,g_{\mu\nu}$ is the conformal term, which scales the
-    overall volume and dictates how the scalar field globally rescales
-    the fundamental clock rate, and
-    $B(\phi)\,\nabla_\mu\phi\,\nabla_\nu\phi$ is the disformal term, which
-    couples matter to the gradients of the time field. Here
-    $B(\phi)$ is the disformal coupling function. The metric signature is taken as
-    $(-,+,+,+)$ throughout. In natural units ($\hbar = c = 1$),
-    $A(\phi)$ is dimensionless and $[B] = M^{-4}$, so that the
-    disformal term carries the same
-    dimension as the metric $g_{\mu\nu}$. The scalar field $\phi$ has
-    mass dimension one ($[\phi] = M$), consistent with a canonical
-    kinetic term in the action. In any local freely falling frame of
-    the causal matter metric $\tilde{g}_{\mu\nu}$, physics reduces strictly to
-    special relativity with an invariant speed of light $c$ (Rule 21).
-</p>
+    <p>
+        where $U_\mu \equiv -\nabla_\mu\theta/\sqrt{-(\nabla\theta)^2}$, $\Pi_{\mu\nu} = g_{\mu\nu} + U_\mu U_\nu$. The compact disformal bracket equals $\Pi_\mu{}^\alpha\Pi_\nu{}^\beta\nabla_\alpha\phi\nabla_\beta\phi-2(U\cdot\nabla\phi)U_{(\mu}\Pi_{\nu)}{}^\alpha\nabla_\alpha\phi$ (written in shorthand as $\tilde{g}_{\mu\nu} = A^2(\phi)g_{\mu\nu} + B(\phi)\nabla_\mu\phi\nabla_\nu\phi$ after reabsorbing the homogeneous timelike trace into the lapse normalization). Here $A_{\rm loc}(u_{\rm grav}) = \exp(\beta_A u_{\rm grav})$ sets the local proper-time lapse and reciprocal spatial optical ruler ($\sigma = 1$ Causal Area Reciprocity), while $B_{\rm eff}(u_{\rm grav},\xi_{\rm grav})$ is the kinetically dressed disformal coupling to field gradients. The metric signature is taken as $(-,+,+,+)$ throughout. In natural units ($\hbar = c = 1$), $A(\phi)$ is dimensionless and $[B_{\rm eff}] = M^{-4}$, so that the disformal term carries the same dimension as the metric $g_{\mu\nu}$. The scalar field $\phi$ has mass dimension one ($[\phi] = M$). In any local freely falling frame of the causal matter metric $\tilde{g}_{\mu\nu}$, physics reduces strictly to special relativity with an invariant speed of light $c$ (Rule 21).
+    </p>
 
 <p>
     <em>Methodological note on expansion versus temporal shear.</em>
@@ -79,16 +66,12 @@
 
 <div class="equation">
     \begin{equation}
-    \Box\phi = \frac{\partial V(\phi)}{\partial \phi} + \frac{\partial A}{\partial \phi}\,T^{\mu}_{\ \mu} + \ldots
+    \nabla_\mu\!\left(P_{,X}\nabla^\mu\phi\right) - \frac{\partial V(\phi)}{\partial \phi} = -\frac{\beta_A}{M_{\rm Pl}}\,\mathcal{T}
         \end{equation}
 </div>
 
 <p>
-    where $T^{\mu}_{\ \mu}$ is the trace of the matter stress-energy
-    tensor. In deep gravitational potential wells—such as the cores
-    of massive spiral galaxies—the high matter density sources a
-    strong local gradient in $\phi$, producing a measurable departure
-    from the standard geometric clock rate.
+    where $\mathcal{T} \equiv g_{\mu\nu}(\sqrt{-\tilde{g}}/\sqrt{-g})\tilde{T}^{\mu\nu}$ is the density-weighted trace of the matter stress-energy tensor ($\mathcal{T} \simeq -A^4\tilde{\rho}_m$ for non-relativistic matter) and $P_{,X}(\xi_{\rm grav}) = k\sqrt{\xi_{\rm grav}} + 2\xi_{\rm grav}$ is the drift-anchored two-branch kinetic stiffness. In deep gravitational potential wells—such as the cores of massive spiral galaxies—the local matter distribution sources a strong potential excursion in $\phi$, producing a measurable departure from the ambient cosmic clock rate.
 </p>
 
 <h3>4.2 Breaking the Isochrony Axiom</h3>
@@ -158,12 +141,14 @@
     where $c_s(r)$ is the local sound speed profile. This acoustic
     crossing time is governed by the local proper time rate, which under
     TEP is modulated by the scalar field $\phi$ through the conformal
-    factor $A(\phi)$. In gravitational bound states, $A(\phi) &lt; 1$,
-    slowing the rate of proper time relative to cosmic background time.
-    The absolute matter-clock rate is defined as
-    $r_j = (d\tilde\tau/dt)_j / (d\tilde\tau/dt)_{\rm cosmic}$, with the
-    strict hierarchy $0 &lt; r_{\rm core} &lt; r_{\rm disk} &lt; r_{\rm cosmic}
-    \equiv 1$. No clock runs faster than cosmic background time; clocks
+    factor $A(\phi)$. In gravitationally bound overdensities, $A(\phi) &lt; 1$,
+    slowing the rate of proper time relative to the cosmic ambient average,
+    whereas in cosmic underdensities (voids) $A(\phi) &gt; 1$ and clocks
+    tick faster than the ambient background ($r_{\rm void} &gt; 1$; Rule 10).
+    Defining the relative matter-clock rate
+    $r_j = (d\tilde\tau/dt)_j / (d\tilde\tau/dt)_{\rm cosmic}$, virialized
+    overdense galaxies obey the internal hierarchy
+    $0 &lt; r_{\rm core} &lt; r_{\rm disk} &lt; r_{\rm cosmic} \equiv 1$: clocks
     in active-shear galactic disks are less slowed than clocks in
     dense nuclear cores.
 </p>
@@ -429,7 +414,7 @@
 <h3>4.6 Universal Scalar-Tensor Action and Field Profile</h3>
 
 <p>
-    The TEP scalar-tensor sector is governed by the universal action (Papers 0 and 11):
+    The TEP scalar-tensor sector is governed by the universal action (Papers 0 and 11), whose canonical unscreened ($P_{,X} \to 1$) reference limit is:
 </p>
 
 <div class="equation">
@@ -441,7 +426,7 @@
 </div>
 
 <p>
-    where matter couples universally to the causal matter metric
+    (with the general nonlinear two-branch k-essence completion $P(\phi,X)$ given in Section 4.1 Eq. 5), where matter couples universally to the causal matter metric
     $\tilde{g}_{\mu\nu} = A^2(\phi)\,g_{\mu\nu} + B(\phi)\,\nabla_\mu\phi\,\nabla_\nu\phi$.
     The conformal coupling function is exponential:
 </p>
@@ -762,7 +747,7 @@
     Pantheon+ supernovae. The simple calibrator-average shift is
     $+0.077 \pm 0.036$ mag. Its exact distance-ladder propagation
     depends on the estimator: the public SH0ES design matrix gives
-    $H_0 = 70.46 \pm 0.97\ {\rm km\,s^{-1}\,Mpc^{-1}}$, while the
+    $H_0 = 70.420 \pm 0.971\ {\rm km\,s^{-1}\,Mpc^{-1}}$, while the
     unified host-level reconstruction of TEP-H0 gives
     $H_0 = 67.83 \pm 1.56\ {\rm km\,s^{-1}\,Mpc^{-1}}$, consistent
     with the CMB value at $0.26\sigma$. Section 9.5 distinguishes
@@ -883,10 +868,9 @@
     contribution to the environmental field level — the well depth
     sources the local field through the host's effective scalar charge,
     which is the shear-sector operator $\mathcal{S}_\Sigma(\mathcal{E})$
-    evaluated at the habitat density (its ambient-density limit
-    $[1+(\rho/\rho_{\rm half})^2]^{-1}$ with $\rho_{\rm half} = 0.5\,
-    M_\odot\,{\rm pc}^{-3}$ is exactly $S_{{\rm local},i}$; Paper 11
-    &sect;2.3, Paper 26 &sect;5). The probe-side clock-amplitude response
+    evaluated on the planar-disk kinetic invariant (its zero-parameter vertical Gauss-law projection
+    $S_{{\rm local},i} = (1 + \xi_{{\rm disk},i})^{-1}$ with $\xi_{{\rm disk},i} = (4\pi G\rho_i z_{d,i})^2/(2g_t^2)$, crossing $g_{\rm disk} = g_t = cH_0/2$ at $\rho_* \simeq 0.48\,M_\odot\,{\rm pc}^{-3}$ for median $z_d \simeq 388$ pc; Paper 11
+    &sect;2.3, Step 68; Paper 26 &sect;5). The probe-side clock-amplitude response
     $\mathcal{S}_A$ — the geometric saturation factor evaluated at the
     Cepheid's own material density — is a per-source constant across the
     calibrator ensemble and is absorbed into the channel-response

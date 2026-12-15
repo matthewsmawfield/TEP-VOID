@@ -24,21 +24,21 @@
       "pre_bbc_tripp_slope": -126518.90359698991,
       "pre_bbc_tripp_slope_err": 26805.82874802123,
       "pre_bbc_tripp_slope_sigma": 4.7198280935943595,
-      "pre_bbc_tripp_p_value": 2.6057588045731556e-06
+      "pre_bbc_tripp_p_value": 2.605758804573144e-06
     },
     "xi_regression": {
-      "slope": 22645.572234590672,
+      "slope": 22645.572234590665,
       "slope_err": 24251.120916524458,
-      "significance_sigma": 0.9337948671543763,
-      "r": 0.025397074927298004,
-      "p_value": 0.350576577908979
+      "significance_sigma": 0.933794867154376,
+      "r": 0.025397074927297997,
+      "p_value": 0.35057657790897906
     },
     "mass_regression": {
-      "slope_mag_per_dex": 0.0031539971670889897,
-      "slope_err": 0.004719139879169094,
-      "significance_sigma": 0.6683415299917574,
-      "r": 0.018180213983269602,
-      "p_value": 0.5040297764938504
+      "slope_mag_per_dex": 0.0031539971670889915,
+      "slope_err": 0.004719139879169095,
+      "significance_sigma": 0.6683415299917577,
+      "r": 0.018180213983269612,
+      "p_value": 0.5040297764938501
     },
     "xi_step_mass_corrected": {
       "value_mag": 0.010369013474962621,
@@ -46,11 +46,11 @@
       "significance_sigma": 1.1022839855109368
     },
     "xi_regression_mass_corrected": {
-      "slope": 9089.463025673533,
-      "slope_err": 24253.67578767431,
-      "significance_sigma": 0.37476641088328505,
-      "r": 0.010195544196147092,
-      "p_value": 0.7078930159489554
+      "slope": 9089.463025673527,
+      "slope_err": 24253.675787674303,
+      "significance_sigma": 0.37476641088328494,
+      "r": 0.010195544196147089,
+      "p_value": 0.7078930159489556
     },
     "joint_fit": {
       "mass_slope": -0.0017644256638767288,
@@ -62,22 +62,22 @@
       "degenerate": false
     },
     "stretch_vs_xi": {
-      "slope": -1673076.299855064,
-      "slope_err": 149712.67416531497,
-      "significance": 11.175248249240596,
-      "r": -0.2944030754138361,
-      "p_value": 9.160758096029928e-28,
+      "slope": -1673076.2998550648,
+      "slope_err": 149712.674165315,
+      "significance": 11.1752482492406,
+      "r": -0.29440307541383615,
+      "p_value": 9.160758096029837e-28,
       "note": "X_i is derived from HOST_LOGMASS via the Tully-Fisher relation, so this correlation is a reparameterization of the well-known mass-stretch correlation and is NOT independent TEP evidence.",
       "stretch_vs_mass": {
-        "slope": -0.3261444849946806,
+        "slope": -0.3261444849946804,
         "slope_err": 0.02903941535175259,
-        "significance": 11.231096805638584,
-        "r": -0.29574596652682733,
-        "p_value": 5.151309679451662e-28
+        "significance": 11.231096805638577,
+        "r": -0.29574596652682716,
+        "p_value": 5.151309679451964e-28
       },
       "partial_corr_xi_given_mass": {
         "r": -0.09028019874226548,
-        "p_value": 0.001033851050281025,
+        "p_value": 0.0010338510502810236,
         "note": "Partial correlation of stretch with X_i after controlling for mass. Since X_i is a deterministic function of mass via Tully-Fisher, this is ~0, confirming the stretch-X_i correlation is entirely explained by the mass-stretch correlation."
       }
     }

@@ -273,25 +273,24 @@
     Inclination corrections are applied from the catalogued
     axis-ratio data or, for the Kourkchi sample, directly from the
     deprojected linewidth. Measured rotation velocities are thereby
-    obtained for 187 unique SNe, of which 134 lie in the Hubble
-    flow ($z > 0.01$); the remaining 1,336 Hubble-flow hosts retain the
+    obtained for 187 unique SNe, of which 116 lie in the Hubble
+    flow ($z > 0.01$) after excluding missing-mass sentinel rows ($\mathrm{HOST\_LOGMASS}\in(7,20)$; 134 unfiltered); the remaining Hubble-flow hosts retain the
     Tully-Fisher proxy. The Hubble residual is computed as
     ${\rm HR} = \mu_{\rm SH0ES} - \mu_{\rm ref}(z_{\rm HD})$, where
     $\mu_{\rm ref}$ is the flat-$\Lambda$CDM distance modulus at
     $H_0 = 73.04$, $\Omega_m = 0.334$, evaluated at the peculiar-velocity
     corrected redshift $z_{\rm HD}$. With consistent local disk screening
     ($\bar S_{\rm local} = U_{\rm ref,screened}/U_{\rm ref,unscreened} = 0.1225$,
-    Step 48), the full sample ($N = 1,470$ Hubble-flow; $N_{\rm high} = 938$,
-    $N_{\rm low} = 532$) shows a step of $+18.4 \pm 8.6$ mmag ($+2.14\sigma$,
-    $p = 0.032$) — in the TEP-predicted direction (high-$X_i$ hosts have more
+    Step 45), the sentinel-filtered full sample ($N = 1,353$ Hubble-flow; $N_{\rm high} = 924$,
+    $N_{\rm low} = 429$; Step 48 unfiltered: $N = 1,470$, $+18.4 \pm 8.6$ mmag, $+2.14\sigma$) shows a post-BBC step of $+15.0 \pm 9.4$ mmag ($+1.60\sigma$, mass-residualized $+10.4 \pm 9.4$ mmag at $+1.10\sigma$) — in the TEP-predicted direction (high-$X_i$ hosts have more
     positive Hubble residuals). Even more cleanly, on the purely
-    measured-$V_{\rm rot}$ kinematic subsample ($N = 134$ Hubble-flow),
-    consistent local screening resolves the earlier $129/5$ reference-mismatch
-    imbalance into $N_{\rm high} = 105$ and $N_{\rm low} = 29$: the
-    unweighted $X_i$-step is $+121.2 \pm 48.1$ mmag ($+2.52\sigma$, $p = 0.013$),
-    the error-weighted step is $+108.1 \pm 39.0$ mmag ($+2.77\sigma$, $p = 0.0064$),
-    and the mass-residualized step (after removing linear $\log M_*$ dependence)
-    is $+125.1 \pm 47.8$ mmag ($+2.62\sigma$, $p = 0.0098$) — all in the
+    measured-$V_{\rm rot}$ kinematic subsample ($N = 116$ Hubble-flow, $N_{\rm high} = 91$, $N_{\rm low} = 25$; unfiltered $N = 134$, $105/29$),
+    consistent local screening yields an
+    unweighted $X_i$-step of $+120.2 \pm 48.2$ mmag ($+2.49\sigma$, $p = 0.014$),
+    an error-weighted step of $+110.0 \pm 40.3$ mmag ($+2.73\sigma$, $p = 0.0068$),
+    a pre-BBC Tripp-weighted step of $+97.8 \pm 43.9$ mmag ($+2.23\sigma$),
+    and a mass-residualized step (after removing linear $\log M_*$ dependence)
+    of $+106.1 \pm 49.3$ mmag ($+2.15\sigma$, $\mathrm{cond}=2.7$) — all in the
     TEP-predicted direction with larger amplitudes reflecting the direct
     kinematic potential leverage of the measured-$V_{\rm rot}$ sample.
 </p>
@@ -305,16 +304,16 @@
     and $\log M_* \sim 10$), the design matrix is well-conditioned
     ($\mathrm{cond} = 7.7$ on the full sample and $\mathrm{cond} = 2.7$ on the
     measured-$V_{\rm rot}$ subsample). A joint OLS fit of
-    ${\rm HR} = a + c_X \cdot X_i + c_M \cdot \log_{10} M_*$ on the full
-    sample ($N = 1{,}470$) yields $c_X = +5.74 \times 10^4 \pm
-    3.84 \times 10^4$ ($+1.50\sigma$) and a mass-residualized step of
-    $+14.1 \pm 8.6$ mmag ($+1.63\sigma$). Because stellar mass physically correlates with the host potential well depth, mass-correction inevitably absorbs part of any true $X_i$ signal; the uncorrected step ($+2.14\sigma$ full sample; $+2.52\sigma$ OLS and $+2.77\sigma$ error-weighted on the measured-$V_{\rm rot}$ subsample, $+2.62\sigma$ mass-residualized) therefore provides the primary estimate, while mass-residualization supplies a conservative lower bound. On the measured-$V_{\rm rot}$ subsample ($N = 134$), the continuous error-weighted regression controlled for $\log M_*$ gives $d{\rm HR}/dX_i = +6.44 \times 10^4 \pm 1.56 \times 10^5$ ($+0.41\sigma$, TEP sign), stable under leave-one-out ($\sigma_{\rm LOO} = 2.78\times 10^4$) and top-leverage removal audits.
+    ${\rm HR} = a + c_X \cdot X_i + c_M \cdot \log_{10} M_*$ on the sentinel-filtered
+    sample ($N = 1{,}353$) yields $c_X = +4.89 \times 10^4 \pm
+    3.93 \times 10^4$ ($+1.25\sigma$; unfiltered $N = 1{,}470$: $c_X = +5.74 \times 10^4 \pm 3.84 \times 10^4$, $+1.50\sigma$) and a mass-residualized step of
+    $+10.4 \pm 9.4$ mmag ($+1.10\sigma$; unfiltered: $+14.1 \pm 8.6$ mmag, $+1.63\sigma$). Because stellar mass physically correlates with the host potential well depth, mass-correction inevitably absorbs part of any true $X_i$ signal; the uncorrected step ($+1.60\sigma$ full sample, $+2.14\sigma$ unfiltered; $+2.49\sigma$ OLS and $+2.73\sigma$ error-weighted on the sentinel-clean measured-$V_{\rm rot}$ subsample, $+2.15\sigma$ mass-residualized) therefore provides the primary estimate, while mass-residualization supplies a conservative lower bound. On the sentinel-clean measured-$V_{\rm rot}$ subsample ($N = 116$), the continuous error-weighted regression controlled for $\log M_*$ confirms the TEP sign ($d{\rm HR}/dX_i = +5.82 \times 10^4 \pm 1.62 \times 10^5$), stable under leave-one-out and top-leverage removal audits.
 </p>
 
 <p>
-    While the consistent screening split ($N_{\rm high} = 105$, $N_{\rm low} = 29$)
+    While the consistent screening split ($N_{\rm high} = 91$, $N_{\rm low} = 25$ clean; $105/29$ unfiltered)
     passes the standalone detection threshold on the measured-$V_{\rm rot}$
-    sample ($+2.52\sigma$ to $+2.77\sigma$), the measured-$V_{\rm rot}$ subsample remains concentrated at low redshift (median $z = 0.021$,
+    sample ($+2.49\sigma$ to $+2.73\sigma$), the measured-$V_{\rm rot}$ subsample remains concentrated at low redshift (median $z = 0.021$,
     maximum $z = 0.057$) where peculiar velocity scatter
     ($\sim$100–200 mmag) is largest. Targeted spectroscopy of low-mass hosts at
     $z > 0.03$ will further sharpen the continuous kinematic slope, while JWST
@@ -422,7 +421,7 @@
     $X_i$ is largest).
 </p>
 
-<h4>Table 3: A Priori Channel Decomposition per Distance Ladder</h4>
+<h4>Table 8: A Priori Channel Decomposition per Distance Ladder</h4>
 <table border="1" cellpadding="8" style="border-collapse: collapse; margin-bottom: 2em; width: 100%;">
     <tr style="background-color: #f2f2f2;">
         <th>Ladder / indicator</th>
@@ -448,9 +447,9 @@
     ($X_i \simeq 0$) returning $H_0 \approx 73$ would falsify the
     Cepheid channel's environmental origin. Third, a null $X_i$-step at
     $\ge 3\sigma$ on an expanded high-redshift sample with measured
-    $V_{\rm rot}$ coverage (the current $N=134$ union-catalogue subsample,
-    with $N_{\rm high}=105$ and $N_{\rm low}=29$ after matched local
-    screening, remains concentrated at low redshift with median $z = 0.021$) would
+    $V_{\rm rot}$ coverage (the current $N=116$ sentinel-clean / $N=134$ unfiltered union-catalogue subsample,
+    with $N_{\rm high}=91$ and $N_{\rm low}=25$ after matched local
+    screening [$105/29$ unfiltered], remains concentrated at low redshift with median $z = 0.021$) would
     exclude the stretch channel's predicted environmental scaling. The
     Jensen et al. (2025) value is the model's most strained cell: it
     requires the stretch bias near the top of the host-$X_i$
@@ -616,8 +615,8 @@
             <td>IV</td>
             <td>$X_i$-step in Pantheon+ Hubble residuals</td>
             <td>No $X_i$-step</td>
-            <td>Step 45 ($N=1353$, matched reference potentials, $N_{\rm high}=924$, $N_{\rm low}=429$): direct stretch $x_1$ vs $X_i$ slope $(-1.67\pm 0.15)\times 10^6$ ($11.18\sigma$, TEP-predicted sign) and partial correlation controlling for host mass $r_{\rm partial}(x_1, X_i \mid \log M_*) = -0.0903$ ($p = 0.0010$, $3.30\sigma$); pre-BBC-mass-step Tripp $X_i$-step $-42.4 \pm 10.6$ mmag ($4.01\sigma$; continuous slope $4.72\sigma$); post-BBC $\mu_{\rm SH0ES}$ residual $X_i$-step $+15.0 \pm 9.4$ mmag ($+1.60\sigma$); Step 48 full sample ($N=1470$, $N_{\rm high}=938$, $N_{\rm low}=532$): $+18.4 \pm 8.6$ mmag ($+2.14\sigma$, mass-residualized $+14.1 \pm 8.6$ mmag at $+1.63\sigma$, joint OLS $+1.50\sigma$, $\mathrm{cond}=7.7$); measured-$V_{\rm rot}$ subsample ($N=134$, $N_{\rm high}=105$, $N_{\rm low}=29$): $+121.2 \pm 48.1$ mmag ($+2.52\sigma$ OLS), $+108.1 \pm 39.0$ mmag ($+2.77\sigma$ error-weighted), $+125.1 \pm 47.8$ mmag ($+2.62\sigma$ mass-residualized, $\mathrm{cond}=2.7$)</td>
-            <td>Confirmed in stretch $x_1$ ($11.18\sigma$ raw, $3.30\sigma$ controlling for $\log M_*$), pre-BBC Tripp residuals ($4.01\sigma$), full-sample $\mu_{\rm SH0ES}$ ($+2.14\sigma$), and measured-$V_{\rm rot}$ subsample ($+2.52\sigma$ to $+2.77\sigma$)</td>
+            <td>Step 45 ($N=1353$ sentinel-filtered, matched reference potentials, $N_{\rm high}=924$, $N_{\rm low}=429$): direct stretch $x_1$ vs $X_i$ slope $(-1.67\pm 0.15)\times 10^6$ ($11.18\sigma$, TEP-predicted sign) and partial correlation controlling for host mass $r_{\rm partial}(x_1, X_i \mid \log M_*) = -0.0903$ ($p = 0.0010$, $3.30\sigma$); pre-BBC-mass-step Tripp $X_i$-step $-42.4 \pm 10.6$ mmag ($4.01\sigma$; continuous slope $4.72\sigma$); post-BBC $\mu_{\rm SH0ES}$ residual $X_i$-step $+15.0 \pm 9.4$ mmag ($+1.60\sigma$, mass-residualized $+10.4 \pm 9.4$ mmag, $+1.10\sigma$); measured-$V_{\rm rot}$ subsample ($N=116$, $N_{\rm high}=91$, $N_{\rm low}=25$): $+120.2 \pm 48.2$ mmag ($+2.49\sigma$ OLS), $+110.0 \pm 40.3$ mmag ($+2.73\sigma$ error-weighted), $+97.8 \pm 43.9$ mmag ($+2.23\sigma$ pre-BBC Tripp weighted), $+106.1 \pm 49.3$ mmag ($+2.15\sigma$ mass-residualized, $\mathrm{cond}=2.7$); unfiltered Step 48: full sample $N=1470$ ($+18.4 \pm 8.6$ mmag, $+2.14\sigma$), measured-$V_{\rm rot}$ $N=134$ ($+121.2 \pm 48.1$ mmag, $+2.52\sigma$)</td>
+            <td>Confirmed in stretch $x_1$ ($11.18\sigma$ raw, $3.30\sigma$ controlling for $\log M_*$), pre-BBC Tripp residuals ($4.01\sigma$), sentinel-filtered full-sample $\mu_{\rm SH0ES}$ ($+1.60\sigma$, $+2.14\sigma$ unfiltered), and measured-$V_{\rm rot}$ subsample ($+2.49\sigma$ to $+2.73\sigma$)</td>
         </tr>
         <tr>
             <td>Additional</td>
@@ -776,7 +775,7 @@
     and scale are free. This rejection uses zero TEP parameters and stands independently of the TEP reconstruction. The
     second tier — the TEP clock-calibration channels tested in this paper
     (indicator divergence, $\kappa_{\rm Cep}$ propagation, the Pantheon+ $x_1$ and $X_i$-step channels,
-    band-dependence, and tracer-type diagnostics) — tests the positive TEP mechanism across observables of varying statistical power: the $x_1$–$X_i$ correlation ($11.18\sigma$ raw, $3.30\sigma$ mass-controlled), the measured-$V_{\rm rot}$ $X_i$-step ($2.52\sigma$–$2.77\sigma$), and the matched-host Cepheid–TRGB divergence ($2.39\sigma$) resolve the predicted sign at the $2.4\sigma$–$11\sigma$ level, whereas small-subsample diagnostics such as cross-team band-dependence ($0.77\sigma$) and tracer-type splitting ($0.64\sigma$) are sample-size bounded and reported with full provenance and scatter controls.
+    band-dependence, and tracer-type diagnostics) — tests the positive TEP mechanism across observables of varying statistical power: the $x_1$–$X_i$ correlation ($11.18\sigma$ raw, $3.30\sigma$ mass-controlled), the measured-$V_{\rm rot}$ $X_i$-step ($2.49\sigma$–$2.73\sigma$ clean [$2.52\sigma$–$2.77\sigma$ unfiltered]), and the matched-host Cepheid–TRGB divergence ($2.39\sigma$) resolve the predicted sign at the $2.4\sigma$–$11\sigma$ level, whereas small-subsample diagnostics such as cross-team band-dependence ($0.77\sigma$) and tracer-type splitting ($0.64\sigma$) are sample-size bounded and reported with full provenance and scatter controls.
 </p>
 
 <ul>

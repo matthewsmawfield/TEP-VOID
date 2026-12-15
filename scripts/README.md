@@ -116,7 +116,7 @@ python3 scripts/generate_site_pdf.py
 python3 scripts/generate_site_pdf.py --quality high --wait-time 10
 ```
 
-Generates `G31-TEP-VOID-v0.4-Valencia.pdf` from the built static site.
+Generates `G31-TEP-VOID-v0.5-Valencia.pdf` from the built static site.
 Requires the site to be built first (`cd site && npm run build`).
 
 ## Utilities

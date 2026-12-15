@@ -68,3 +68,7 @@ cline-runner*.*
 data/raw/external/hyperleda_vii237.vot
 
 manuscripts/
+
+# Cleanup / hygiene rules
+.pytest_cache/
+.venv*/

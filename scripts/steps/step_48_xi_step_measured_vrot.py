@@ -120,8 +120,12 @@ class MeasuredVrotXiStep:
             n_measured = 0
             print_status(f"  All SNe with TF proxy: {len(df)}", "INFO")
 
-        # Hubble-flow SNe
-        self.hf = df[df['zCMB'] > 0.01].copy()
+        # Hubble-flow SNe (exclude missing-mass sentinels <= 7 and >= 20, matching step_45)
+        self.hf = df[
+            (df['zCMB'] > 0.01)
+            & (df['HOST_LOGMASS'] > 7.0)
+            & (df['HOST_LOGMASS'] < 20.0)
+        ].copy()
         print_status(f"  Hubble-flow SNe (z > 0.01): {len(self.hf)}", "INFO")
 
         if self.has_measured_vrot and n_measured > 0:
@@ -173,6 +177,23 @@ class MeasuredVrotXiStep:
             hf['hubble_residual'] = hf['m_b_corr'].values - (mu_ref + M_B)
 
         print_status(f"  HR range: {hf['hubble_residual'].min():.3f} to {hf['hubble_residual'].max():.3f} mag", "INFO")
+
+        # Also compute pre-BBC-mass-step SALT Tripp residuals (mB + alpha*x1 - beta*c - mu_ref),
+        # matching step_45, because Pantheon+ BS21 pre-subtracts a ~-0.058 mag host-mass step
+        # inside biasCor_m_b / MU_SH0ES.
+        if all(c in hf.columns for c in ('mB', 'x1', 'c')):
+            z_for_tripp = hf['zHD'].values if 'zHD' in hf.columns else hf['zCMB'].values
+            mu_ref_t = self._mu_ref(z_for_tripp)
+            mu_tripp = hf['mB'].values + 0.148 * hf['x1'].values - 3.09 * hf['c'].values
+            mu_tripp -= np.median(mu_tripp - hf['MU_SH0ES'].values) if 'MU_SH0ES' in hf.columns else np.median(mu_tripp - mu_ref_t)
+            hf_tripp = hf.copy()
+            hf_tripp['hubble_residual'] = mu_tripp - mu_ref_t
+            self._step_test(hf_tripp, 'full_sample_pre_bbc_tripp', 'Full sample (pre-BBC Tripp)')
+            if self.has_measured_vrot:
+                meas_tripp = hf_tripp[hf_tripp['V_rot_source'] == 'measured']
+                if len(meas_tripp) > 50:
+                    self._step_test(meas_tripp, 'measured_vrot_pre_bbc_tripp', 'Measured V_rot (pre-BBC Tripp)')
+                    self._step_test_weighted(meas_tripp, 'measured_vrot_pre_bbc_tripp_weighted', 'Measured V_rot (pre-BBC Tripp weighted)')
 
         # Full sample X_i-step
         self._step_test(hf, 'full_sample', 'Full sample')

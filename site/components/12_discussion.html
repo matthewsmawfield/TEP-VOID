@@ -107,7 +107,7 @@
 
 <p>
     Under the universal scalar-tensor action (Section 4.6), matter couples universally to the unified causal
-    matter metric $\tilde{g}_{\mu\nu} = -A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu + A_{\rm sp}^2(u_{\rm drift}(t,\mathbf x))\Pi_{\mu\nu} + B(\phi)\Pi_\mu^\alpha\Pi_\nu^\beta\nabla_\alpha\phi\nabla_\beta\phi$ (reducing to $\tilde{g}_{\mu\nu} = A^2(\phi)\,g_{\mu\nu} + B(\phi)\,\nabla_\mu\phi\,\nabla_\nu\phi$ in the conformal-clock projection; Paper 0 §2.2, Step 80)
+    matter metric $\tilde{g}_{\mu\nu} = -A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu + A_{\rm loc}^{-2}(u_{\rm grav}(\mathbf x))A_{\rm sp}^2(u_{\rm drift}(t,\mathbf x))\Pi_{\mu\nu} + B_{\rm eff}(u_{\rm grav},\xi_{\rm grav})\bigl[\nabla_\mu\phi\nabla_\nu\phi-(U\cdot\nabla\phi)^2U_\mu U_\nu\bigr]$ (reducing to $\tilde{g}_{\mu\nu} = A^2(\phi)\,g_{\mu\nu} + B(\phi)\,\nabla_\mu\phi\,\nabla_\nu\phi$ in the conformal-clock projection; Paper 0 §2.2, Step 86)
     with bare coupling $\beta_A = -1$ (Cassini bounds constrain the screened Solar-System source charge
     $S_\Sigma^{(\odot)} \lesssim 1.15 \times 10^{-5}$ under the unified unstretched-space PPN mapping [$5.8 \times 10^{-6}$ on the isotropic-conformal benchmark], with the solved two-branch solar profile giving $y_{\rm tb}(1.6\,R_\odot)=2.16\times 10^{-8}$ and $|\gamma_{\rm PPN}-1|=4.32\times 10^{-8}\ll 2.3\times 10^{-5}$; Paper 0 §7).
     The coupled channel allocation (Section 4.8 and Paper 11 Appendix C.4) rigorously demonstrates that
@@ -285,14 +285,15 @@
         the pre-BBC-mass-step Tripp $X_i$-step is $-42.4 \pm 10.6$ mmag
         ($4.01\sigma$; continuous slope $4.72\sigma$), while the post-BBC
         $\mu_{\rm SH0ES}$ residual step is $+15.0 \pm 9.4$ mmag ($+1.60\sigma$).
-        In the Step 48 analysis ($N=1,470$ Hubble-flow, $N_{\rm high}=938$,
-        $N_{\rm low}=532$), the full-sample step is $+18.4 \pm 8.6$ mmag
-        ($+2.14\sigma$, mass-residualized $+14.1 \pm 8.6$ mmag at $+1.63\sigma$),
+        In the measured-$V_{\rm rot}$ analysis excluding missing-mass sentinels ($\mathrm{HOST\_LOGMASS}\in(7,20)$; Step 45 rule; $N=1,353$ Hubble-flow, $N_{\rm high}=924$,
+        $N_{\rm low}=429$), the full-sample post-BBC step is $+15.0 \pm 9.4$ mmag
+        ($+1.60\sigma$, mass-residualized $+10.4 \pm 9.4$ mmag at $+1.10\sigma$),
         and on the purely measured-$V_{\rm rot}$ union-catalogue subsample
-        ($N=134$ Hubble-flow, $N_{\rm high}=105$, $N_{\rm low}=29$) the step is
-        $+121.2 \pm 48.1$ mmag ($+2.52\sigma$ OLS), $+108.1 \pm 39.0$ mmag
-        ($+2.77\sigma$ error-weighted), and $+125.1 \pm 47.8$ mmag
-        ($+2.62\sigma$ mass-residualized, $\mathrm{cond}=2.7$).</li>
+        ($N=116$ Hubble-flow, $N_{\rm high}=91$, $N_{\rm low}=25$) the step is
+        $+120.2 \pm 48.2$ mmag ($+2.49\sigma$ OLS), $+110.0 \pm 40.3$ mmag
+        ($+2.73\sigma$ error-weighted), $+97.8 \pm 43.9$ mmag ($+2.23\sigma$
+        pre-BBC Tripp weighted), and $+106.1 \pm 49.3$ mmag
+        ($+2.15\sigma$ mass-residualized, $\mathrm{cond}=2.7$).</li>
     <li>An account of the JWST high-redshift galaxy anomalies
         (companion paper TEP-JWST, Paper 12), where transferring the
         Paper 11 response scale ($K_{\rm gal} = 1.263 \times 10^6$,
@@ -392,15 +393,16 @@
 
 <p>
     The $X_i$-step and potential-scaling tests return consistent directional
-    evidence across every estimator in the pipeline: the Step 45 stretch
+    evidence across every estimator in the pipeline: the stretch
     regression ($11.18\sigma$ raw, $3.30\sigma$ partial controlling for
-    $\log M_*$, $4.01\sigma$ pre-BBC Tripp step), the Step 48 full-sample
-    step ($N=1470$, $+18.4 \pm 8.6$ mmag, $+2.14\sigma$; mass-residualized
-    $+14.1 \pm 8.6$ mmag, $+1.63\sigma$; joint OLS $+5.74 \times 10^4 \pm 3.84 \times 10^4$,
-    $+1.50\sigma$, $\mathrm{cond}=7.7$), the Step 48 measured-$V_{\rm rot}$
-    subsample ($N=134$, $+121.2 \pm 48.1$ mmag at $+2.52\sigma$ OLS;
-    $+108.1 \pm 39.0$ mmag at $+2.77\sigma$ error-weighted; $+125.1 \pm 47.8$ mmag
-    at $+2.62\sigma$ mass-residualized, $\mathrm{cond}=2.7$), and the Step 36
+    $\log M_*$, $4.01\sigma$ pre-BBC Tripp step), the full-sample
+    step ($N=1353$, $+15.0 \pm 9.4$ mmag, $+1.60\sigma$; mass-residualized
+    $+10.4 \pm 9.4$ mmag, $+1.10\sigma$; joint OLS $+4.89 \times 10^4 \pm 3.93 \times 10^4$,
+    $+1.25\sigma$, $\mathrm{cond}=7.7$), the measured-$V_{\rm rot}$
+    subsample ($N=116$, $+120.2 \pm 48.2$ mmag at $+2.49\sigma$ OLS;
+    $+110.0 \pm 40.3$ mmag at $+2.73\sigma$ error-weighted; $+97.8 \pm 43.9$ mmag
+    at $+2.23\sigma$ pre-BBC Tripp weighted; $+106.1 \pm 49.3$ mmag
+    at $+2.15\sigma$ mass-residualized, $\mathrm{cond}=2.7$), and the
     CF4 $\Delta\mu$ regressions ($-3.99 \times 10^5$ mag full sample,
     $-6.92 \times 10^5$ mag non-R22, $-5.69 \times 10^5$ mag hierarchical).
     Combined with the $\Delta\chi^2 \gt 100$ native $\mu$-space falsification

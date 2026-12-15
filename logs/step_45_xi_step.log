@@ -1,62 +1,62 @@
-[22:11:22] [INFO] ======================================================================
-[22:11:22] [INFO] Step 45: X_i-Step Test in Pantheon+ Hubble Residuals
-[22:11:22] [INFO] ======================================================================
-[22:11:22] [PROCESS]   Loaded 1701 Pantheon+ rows
-[22:11:22] [PROCESS]   1543 unique SNe
-[22:11:22] [PROCESS]   1353 Hubble-flow SNe with mass (z > 0.01, logM > 7)
-[22:11:22] [PROCESS]   1214 Hubble-flow SNe with mass (z > 0.023)
-[22:11:22] [INFO]   V_rot: 116 measured, 1237 TF proxy
-[22:11:22] [TEST]   V_rot range: 30.9 - 975.6 km/s
-[22:11:22] [TEST]   X range: -0.792 - 6.192 x 1e-7
-[22:11:22] [TEST]   HR range: -0.740 - 0.743 mag
-[22:11:22] [INFO] 
-[22:11:22] [TEST]   --- Test 1: Standard mass step (logM = 10.5) ---
-[22:11:22] [TEST]   N_high = 475, N_low = 878
-[22:11:22] [TEST]   HR_high = 0.0055 +/- 0.0070
-[22:11:22] [TEST]   HR_low = 0.0037 +/- 0.0052
-[22:11:22] [TEST]   Mass step = 1.8 +/- 8.7 mmag (0.21 sigma)
-[22:11:22] [INFO] 
-[22:11:22] [TEST]   --- Test 2: X_i step (X = 0) ---
-[22:11:22] [TEST]   N_highX = 924, N_lowX = 429
-[22:11:22] [TEST]   HR_highX = 0.0091 +/- 0.0049
-[22:11:22] [TEST]   HR_lowX = -0.0059 +/- 0.0080
-[22:11:22] [TEST]   X step (post-BBC MU_SH0ES) = 15.0 +/- 9.4 mmag (1.60 sigma)
-[22:11:22] [TEST]   X step (pre-BBC Tripp mB+a*x1-b*c) = -42.4 +/- 10.6 mmag (4.01 sigma)
-[22:11:22] [TEST]   Pre-BBC continuous slope = -1.27e+05 +/- 2.68e+04 (4.72 sigma, p = 2.61e-06)
-[22:11:22] [TEST]   Direction: TEP-predicted (high-X -> positive HR)
-[22:11:22] [INFO] 
-[22:11:22] [TEST]   --- Test 3: Continuous regression HR vs X ---
-[22:11:22] [TEST]   slope = 2.26e+04 +/- 2.43e+04 mag per unit X
-[22:11:22] [TEST]   R = 0.0254, p = 0.3506, significance = 0.93 sigma
-[22:11:22] [INFO] 
-[22:11:22] [TEST]   --- Test 4: Continuous regression HR vs logM ---
-[22:11:22] [TEST]   slope = 0.0032 +/- 0.0047 mag/dex
-[22:11:22] [TEST]   R = 0.0182, p = 0.5040, significance = 0.67 sigma
-[22:11:22] [INFO] 
-[22:11:22] [TEST]   --- Test 5: X_i step after mass-step correction ---
-[22:11:22] [TEST]   X step (mass-corrected) = 10.4 +/- 9.4 mmag (1.10 sigma)
-[22:11:22] [TEST]   slope (mass-corrected) = 9.09e+03 +/- 2.43e+04
-[22:11:22] [TEST]   R = 0.0102, p = 0.7079, significance = 0.37 sigma
-[22:11:22] [INFO] 
-[22:11:22] [TEST]   --- Test 6: Joint fit HR = a + b*logM + c*X ---
-[22:11:22] [TEST]   b (mass slope) = -0.0018 +/- 0.0086 mag/dex (0.2049795709600804 sigma)
-[22:11:22] [TEST]   c (X slope) = 3.02e+04 +/- 4.42e+04 (0.6832766922394958 sigma)
-[22:11:22] [TEST]   Direction of c: TEP-predicted
-[22:11:22] [INFO] 
-[22:11:22] [TEST]   --- Test 7: SN stretch (x1) vs X ---
-[22:11:22] [INFO]   NOTE: X_i is derived from mass via Tully-Fisher;
-[22:11:22] [INFO]         stretch-X_i is NOT independent of mass-stretch.
-[22:11:22] [TEST]   x1 vs X: slope = -1.67e+06 +/- 1.50e+05 (11.18 sigma)
-[22:11:22] [TEST]   R = -0.2944, p = 0.0000
-[22:11:22] [TEST]   Direction: TEP-predicted (high-X -> negative x1)
-[22:11:22] [TEST]   x1 vs logM: slope = -0.3261 +/- 0.0290 (11.23 sigma)
-[22:11:22] [TEST]   R(x1,logM) = -0.2957, R(x1,X) = -0.2944
-[22:11:22] [TEST]   Partial corr(x1, X | logM): r = -0.090280, p = 0.0010
-[22:11:23] [SUCCESS]   Figure saved to /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-VOID/results/figures/step_45_xi_step.png
-[22:11:23] [INFO] 
-[22:11:23] [INFO] ======================================================================
-[22:11:23] [INFO] INTERPRETATION
-[22:11:23] [INFO] ======================================================================
-[22:11:23] [TEST] SUGGESTIVE: The X_i-step is in the TEP-predicted direction at 1.10sigma after mass correction. The signal is not significant with the current sample (1353 SNe) and rough V_rot proxy, but the direction is consistent with the prediction.
-[22:11:23] [SUCCESS]   Summary saved to /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-VOID/results/outputs/step_45_xi_step.json
-[22:11:23] [SUCCESS] Step 45 complete
+[22:41:02] [INFO] ======================================================================
+[22:41:02] [INFO] Step 45: X_i-Step Test in Pantheon+ Hubble Residuals
+[22:41:02] [INFO] ======================================================================
+[22:41:02] [PROCESS]   Loaded 1701 Pantheon+ rows
+[22:41:02] [PROCESS]   1543 unique SNe
+[22:41:02] [PROCESS]   1353 Hubble-flow SNe with mass (z > 0.01, logM > 7)
+[22:41:02] [PROCESS]   1214 Hubble-flow SNe with mass (z > 0.023)
+[22:41:02] [INFO]   V_rot: 116 measured, 1237 TF proxy
+[22:41:02] [TEST]   V_rot range: 30.9 - 975.6 km/s
+[22:41:02] [TEST]   X range: -0.792 - 6.192 x 1e-7
+[22:41:02] [TEST]   HR range: -0.740 - 0.743 mag
+[22:41:02] [INFO] 
+[22:41:02] [TEST]   --- Test 1: Standard mass step (logM = 10.5) ---
+[22:41:02] [TEST]   N_high = 475, N_low = 878
+[22:41:02] [TEST]   HR_high = 0.0055 +/- 0.0070
+[22:41:02] [TEST]   HR_low = 0.0037 +/- 0.0052
+[22:41:02] [TEST]   Mass step = 1.8 +/- 8.7 mmag (0.21 sigma)
+[22:41:02] [INFO] 
+[22:41:02] [TEST]   --- Test 2: X_i step (X = 0) ---
+[22:41:02] [TEST]   N_highX = 924, N_lowX = 429
+[22:41:02] [TEST]   HR_highX = 0.0091 +/- 0.0049
+[22:41:02] [TEST]   HR_lowX = -0.0059 +/- 0.0080
+[22:41:02] [TEST]   X step (post-BBC MU_SH0ES) = 15.0 +/- 9.4 mmag (1.60 sigma)
+[22:41:02] [TEST]   X step (pre-BBC Tripp mB+a*x1-b*c) = -42.4 +/- 10.6 mmag (4.01 sigma)
+[22:41:02] [TEST]   Pre-BBC continuous slope = -1.27e+05 +/- 2.68e+04 (4.72 sigma, p = 2.61e-06)
+[22:41:02] [TEST]   Direction: TEP-predicted (high-X -> positive HR)
+[22:41:02] [INFO] 
+[22:41:02] [TEST]   --- Test 3: Continuous regression HR vs X ---
+[22:41:02] [TEST]   slope = 2.26e+04 +/- 2.43e+04 mag per unit X
+[22:41:02] [TEST]   R = 0.0254, p = 0.3506, significance = 0.93 sigma
+[22:41:02] [INFO] 
+[22:41:02] [TEST]   --- Test 4: Continuous regression HR vs logM ---
+[22:41:02] [TEST]   slope = 0.0032 +/- 0.0047 mag/dex
+[22:41:02] [TEST]   R = 0.0182, p = 0.5040, significance = 0.67 sigma
+[22:41:02] [INFO] 
+[22:41:02] [TEST]   --- Test 5: X_i step after mass-step correction ---
+[22:41:02] [TEST]   X step (mass-corrected) = 10.4 +/- 9.4 mmag (1.10 sigma)
+[22:41:02] [TEST]   slope (mass-corrected) = 9.09e+03 +/- 2.43e+04
+[22:41:02] [TEST]   R = 0.0102, p = 0.7079, significance = 0.37 sigma
+[22:41:02] [INFO] 
+[22:41:02] [TEST]   --- Test 6: Joint fit HR = a + b*logM + c*X ---
+[22:41:02] [TEST]   b (mass slope) = -0.0018 +/- 0.0086 mag/dex (0.2049795709600804 sigma)
+[22:41:02] [TEST]   c (X slope) = 3.02e+04 +/- 4.42e+04 (0.6832766922394958 sigma)
+[22:41:02] [TEST]   Direction of c: TEP-predicted
+[22:41:02] [INFO] 
+[22:41:02] [TEST]   --- Test 7: SN stretch (x1) vs X ---
+[22:41:02] [INFO]   NOTE: X_i is derived from mass via Tully-Fisher;
+[22:41:02] [INFO]         stretch-X_i is NOT independent of mass-stretch.
+[22:41:02] [TEST]   x1 vs X: slope = -1.67e+06 +/- 1.50e+05 (11.18 sigma)
+[22:41:02] [TEST]   R = -0.2944, p = 0.0000
+[22:41:02] [TEST]   Direction: TEP-predicted (high-X -> negative x1)
+[22:41:02] [TEST]   x1 vs logM: slope = -0.3261 +/- 0.0290 (11.23 sigma)
+[22:41:02] [TEST]   R(x1,logM) = -0.2957, R(x1,X) = -0.2944
+[22:41:02] [TEST]   Partial corr(x1, X | logM): r = -0.090280, p = 0.0010
+[22:41:03] [SUCCESS]   Figure saved to /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-VOID/results/figures/step_45_xi_step.png
+[22:41:03] [INFO] 
+[22:41:03] [INFO] ======================================================================
+[22:41:03] [INFO] INTERPRETATION
+[22:41:03] [INFO] ======================================================================
+[22:41:03] [TEST] SUGGESTIVE: The X_i-step is in the TEP-predicted direction at 1.10sigma after mass correction. The signal is not significant with the current sample (1353 SNe) and rough V_rot proxy, but the direction is consistent with the prediction.
+[22:41:03] [SUCCESS]   Summary saved to /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-VOID/results/outputs/step_45_xi_step.json
+[22:41:03] [SUCCESS] Step 45 complete

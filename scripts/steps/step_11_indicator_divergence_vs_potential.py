@@ -146,17 +146,49 @@ class Step11IndicatorDivergence:
             host_pgc = dict(zip(hosts["_canon"], hosts["pgc"]))
             host_source = dict(zip(hosts["pgc"], hosts["source_id"]))
             strat_screening = dict(zip(strat["source_id"], strat["shear_suppression"]))
+            strat_sigma = dict(zip(strat["source_id"], strat["sigma_inferred"]))
 
             df["pgc"] = df["_canon"].map(host_pgc)
             df["source_id"] = df["pgc"].map(host_source)
             df["S_total"] = df["source_id"].map(strat_screening).fillna(1.0)
-            # Screened X_i uses the SCREENED anchor reference (U_ref_screened),
-            # not the unscreened one. The TEP endpoint form is:
-            #   X_i = (S_total * sigma_v^2 - U_ref_screened) / c^2
-            # where U_ref_screened = sum(w_a * S_a * sigma_a^2) / sum(w_a).
-            # Using the unscreened U_ref with screened host potentials is
-            # inconsistent and destroys the signal (see TEP-H0 tep_correction.py).
-            df["X_i_screened"] = (df["S_total"].values * df["sigma_v"].values ** 2 - self.U_REF_SCREENED) / self.C_KMS ** 2
+            # Align inner-potential dispersion sigma_* with TEP-H0 Step 03 and extract pure unshrunk
+            # Cepheid-only host moduli from SH0ES2022 (excluding SN calibrator and Hubble-flow rows)
+            df["sigma_v"] = df["source_id"].map(strat_sigma).fillna(df["sigma_v"])
+            df["X_i"] = (df["sigma_v"].values ** 2 - self.U_REF) / self.C_KMS ** 2
+
+            sh0es_dir = tep_h0_root / "data" / "raw" / "external" / "Cepheid-Distance-Ladder-Data" / "SH0ES2022"
+            if (sh0es_dir / "L_R22.txt").exists():
+                from scipy import linalg as sp_linalg
+                L_r = np.loadtxt(sh0es_dir / "L_R22.txt", delimiter="\t")
+                y_r = np.loadtxt(
+                    sh0es_dir / "y_R22.txt", unpack=True, skiprows=1,
+                    dtype={"names": ("Source", "Data"), "formats": ("S20", np.float64)},
+                )[1]
+                C_r = np.loadtxt(sh0es_dir / "C_R22.txt", delimiter="\t")
+                q_r = np.loadtxt(sh0es_dir / "q_R22.txt", unpack=True, dtype="str")
+                mb_idx = np.where(q_r == "MB")[0]
+                if len(mb_idx) > 0:
+                    cep_rows = np.abs(L_r[:, mb_idx[0]]) < 0.01
+                    keep_cols = np.any(np.abs(L_r[cep_rows]) > 1e-12, axis=0)
+                    Lc_r = sp_linalg.cholesky(C_r[np.ix_(cep_rows, cep_rows)])
+                    A_w = sp_linalg.solve_triangular(Lc_r, L_r[cep_rows][:, keep_cols], lower=True, check_finite=False)
+                    y_w = sp_linalg.solve_triangular(Lc_r, y_r[cep_rows], lower=True, check_finite=False)
+                    theta_r, _, _, _ = np.linalg.lstsq(A_w, y_w, rcond=1e-12)
+                    A_w_pinv = np.linalg.pinv(A_w, rcond=1e-12)
+                    mu_ca_map, err_ca_map = {}, {}
+                    for j_c, nm_c in enumerate(q_r[keep_cols]):
+                        if nm_c.startswith("mu_"):
+                            h_c = nm_c.replace("mu_", "")
+                            mu_ca_map[h_c] = float(theta_r[j_c])
+                            err_ca_map[h_c] = float(np.linalg.norm(A_w_pinv[j_c, :]))
+                    df["mu_cepheid_unshrunk"] = df["source_id"].map(mu_ca_map).fillna(df["mu_cepheid"])
+                    df["mu_cepheid_unshrunk_err"] = df["source_id"].map(err_ca_map).fillna(df["mu_cepheid_err"])
+                    df["delta_mu"] = df["mu_cepheid_unshrunk"] - df["mu_trgb"]
+                    df["delta_mu_err"] = np.sqrt(df["mu_cepheid_unshrunk_err"] ** 2 + df["mu_trgb_err"] ** 2)
+
+            # Symmetric two-factor screened anchor reference from TEP-H0 (sqrt(U_ref) = 26.361 km/s)
+            u_ref_sym = 26.360795823033467 ** 2
+            df["X_i_screened"] = (df["S_total"].values * df["sigma_v"].values ** 2 - u_ref_sym) / self.C_KMS ** 2
             n_matched = df["pgc"].notna().sum()
             print_status(f"  Loaded TEP screening factors from TEP-H0 Step 03 ({n_matched}/{len(df)} matched)", "INFO")
             df = df.drop(columns=["_canon"])

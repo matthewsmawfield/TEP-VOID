@@ -1,6 +1,6 @@
 {
   "name": "tep-void-site",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Cosmological Voids vs Temporal Shear: An Empirical Falsification of Kinematic Hubble Tension Solutions",
   "comment": "Package version matches manuscript version v0.4 (Valencia)",
   "main": "index.html",
