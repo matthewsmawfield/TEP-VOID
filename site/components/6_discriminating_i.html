@@ -1,613 +1,613 @@
 <h2>5. Discriminating Observable I: Indicator-Specific Distance Divergence</h2>
 
 <p>
-    The first discriminating observable is the most direct test of the
-    TEP prediction: Cepheid distances should be systematically shorter
-    than TRGB distances in the same galaxies. The critical distinguishing
-    feature is that Cepheid distances explicitly encode a transported
-    periodic timescale whose rest-frame inference uses the host
-    spectroscopic redshift. TRGB and JAGB do not contain an analogous
-    period-transport operation. The void model predicts no difference: a
-    kinematic outflow acts on the galaxy as a whole and cannot produce
-    a distance discrepancy between two stars in the same galaxy.
+ The first discriminating observable is the most direct test of the
+ TEP prediction: Cepheid distances should be systematically shorter
+ than TRGB distances in the same galaxies. The critical distinguishing
+ feature is that Cepheid distances explicitly encode a transported
+ periodic timescale whose rest-frame inference uses the host
+ spectroscopic redshift. TRGB and JAGB do not contain an analogous
+ period-transport operation. The void model predicts no difference: a
+ kinematic outflow acts on the galaxy as a whole and cannot produce
+ a distance discrepancy between two stars in the same galaxy.
 </p>
 
 <h3>5.1 The Direct Indicator Comparison</h3>
 
 <p>
-    The CosmicFlows-4 catalog (Tully et al. 2023) provides distance
-    moduli from multiple methods for individual galaxies in its table2
-    release. Of the 55,877 galaxies in the catalog, 22 have both
-    Cepheid (${\rm DM}_{\rm Cep}$) and TRGB (${\rm DM}_{\rm TRGB}$)
-    distance modulus measurements. For these 22 galaxies, the direct
-    offset
+ The CosmicFlows-4 catalog (Tully et al. 2023) provides distance
+ moduli from multiple methods for individual galaxies in its table2
+ release. Of the 55,877 galaxies in the catalog, 22 have both
+ Cepheid (${\rm DM}_{\rm Cep}$) and TRGB (${\rm DM}_{\rm TRGB}$)
+ distance modulus measurements. For these 22 galaxies, the direct
+ offset
 </p>
 
 <div class="equation">
-    \begin{equation}
-    \Delta\mu = {\rm DM}_{\rm Cep} - {\rm DM}_{\rm TRGB}
-        \end{equation}
+ \begin{equation}
+ \Delta\mu = {\rm DM}_{\rm Cep} - {\rm DM}_{\rm TRGB}
+ \end{equation}
 </div>
 
 <p>
-    tests the two models' mutually exclusive predictions. Under the
-    void model, $\Delta\mu = 0$. Under TEP, $\Delta\mu &lt; 0$ because
-    Cepheid distances are compressed by the acoustic clock bias.
+ tests the two models' mutually exclusive predictions. Under the
+ void model, $\Delta\mu = 0$. Under TEP, $\Delta\mu &lt; 0$ because
+ Cepheid distances are compressed by the acoustic clock bias.
 </p>
 
 <h3>5.2 Result</h3>
 
 <p>
-    The data exhibit a statistically significant directional preference
-    for the TEP-predicted sign, and the potential scaling has the
-    correct sign for homogeneous Cepheid reductions. The void model
-    predicts $\Delta\mu = 0$ for all galaxies; TEP predicts
-    $\Delta\mu &lt; 0$ with magnitude scaling as $\kappa_{\rm Cep} \cdot
-    X_i$. Three lines of evidence support the TEP prediction.
+ The data exhibit a statistically significant directional preference
+ for the TEP-predicted sign, and the potential scaling has the
+ correct sign for homogeneous Cepheid reductions. The void model
+ predicts $\Delta\mu = 0$ for all galaxies; TEP predicts
+ $\Delta\mu &lt; 0$ with magnitude scaling as $\kappa_{\rm Cep} \cdot
+ X_i$. Three lines of evidence support the TEP prediction.
 </p>
 
 <p>
-    <em>First: the sign test.</em> 17 of the 22 galaxies (77%) show
-    Cepheid distances shorter than TRGB. Under a null hypothesis of
-    no directional preference ($p = 0.5$), the probability of
-    observing 17 or more of 22 with the TEP-predicted negative sign
-    is $p = 0.0085$, corresponding to $2.39\sigma$ (one-sided). The
-    sign test is partially robust to pipeline zero-point offsets: a
-    constant offset shifts the mean of the $\Delta\mu$ distribution
-    but can move individual galaxies through zero, altering the sign
-    count. However, the signal is strongest in the non-R22 subset
-    (13/16, $p = 0.011$, $2.30\sigma$), least affected by
-    CF4 registration. The 6 R22-matched galaxies show 4 of 6
-    ($p = 0.34$, $0.40\sigma$), consistent with the registration
-    confound identified in Section 5.4. A hierarchical
-    pipeline-intercept regression (Section 5.5) indicates that the
-    TEP slope is compatible with zero after accounting for the
-    pipeline offset, with the offset detected at $2.87\sigma$
-    Gaussian ($3.03\sigma$ Student-$t$, $\nu = 4$).
+ <em>First: the sign test.</em> 17 of the 22 galaxies (77%) show
+ Cepheid distances shorter than TRGB. Under a null hypothesis of
+ no directional preference ($p = 0.5$), the probability of
+ observing 17 or more of 22 with the TEP-predicted negative sign
+ is $p = 0.0085$, corresponding to $2.39\sigma$ (one-sided). The
+ sign test is partially robust to pipeline zero-point offsets: a
+ constant offset shifts the mean of the $\Delta\mu$ distribution
+ but can move individual galaxies through zero, altering the sign
+ count. However, the signal is strongest in the non-R22 subset
+ (13/16, $p = 0.011$, $2.30\sigma$), least affected by
+ CF4 registration. The 6 R22-matched galaxies show 4 of 6
+ ($p = 0.34$, $0.40\sigma$), consistent with the registration
+ confound identified in Section 5.4. A hierarchical
+ pipeline-intercept regression (Section 5.5) indicates that the
+ TEP slope is compatible with zero after accounting for the
+ pipeline offset, with the offset detected at $2.87\sigma$
+ Gaussian ($3.03\sigma$ Student-$t$, $\nu = 4$).
 </p>
 
 <p>
-    <em>Second: the Xi regression on homogeneous reductions.</em>
-    Section 5.5 reports the regression of $\Delta\mu$ on the screened
-    TEP potential coordinate $X_i = (S_{\rm total}\,U_i - U_{\rm
-    ref})/c^2$. On the TEP-H0 raw data (18 galaxies, consistent
-    SH0ES Cepheid pipeline, full screening), the slope is $-1.47
-    \times 10^5 \pm 5.08 \times 10^5$ mag — correct negative sign,
-    consistent with the TEP prediction of slope $= -\kappa_{\rm Cep}$.
-    On the CF4 non-R22 subset (16 galaxies, screened), the slope is
-    $-6.92 \times 10^5 \pm 6.19 \times 10^5$ mag ($1.12\sigma$) —
-    also correct negative sign. When the comparison is restricted to
-    a homogeneous Cepheid reduction, the offset is compatible with scaling with the TEP
-    potential coordinate in the predicted direction. The
-    potential-scaling coefficient is measured by the TEP-H0 Step 44
-    redshift-only WLS regression in $H_0$ space at
-    $\kappa_{\rm Cep} = (1.275 \pm 0.370) \times 10^6$ mag
-    ($3.44\sigma$ at $\sigma_v = 150$ km/s, correct sign), across
-    the redshift-distance block ($N = 33$). The joint multi-block
-    likelihood combining the redshift-distance ($N = 33$), TRGB
-    differential ($N = 18$), and geometric anchor ($N = 2$) blocks
-    returns $\kappa_{\rm Cep} = (0.665 \pm 0.362) \times 10^6$ mag
-    ($1.83\sigma$), serving as a consistency check.
+ <em>Second: the Xi regression on homogeneous reductions.</em>
+ Section 5.5 reports the regression of $\Delta\mu$ on the screened
+ TEP potential coordinate $X_i = (S_{\rm total}\,U_i - U_{\rm
+ ref})/c^2$. On the TEP-H0 raw data (18 galaxies, consistent
+ SH0ES Cepheid pipeline, full screening), the slope is $-1.47
+ \times 10^5 \pm 5.08 \times 10^5$ mag — correct negative sign,
+ consistent with the TEP prediction of slope $= -\kappa_{\rm Cep}$.
+ On the CF4 non-R22 subset (16 galaxies, screened), the slope is
+ $-6.92 \times 10^5 \pm 6.19 \times 10^5$ mag ($1.12\sigma$) —
+ also correct negative sign. When the comparison is restricted to
+ a homogeneous Cepheid reduction, the offset is compatible with scaling with the TEP
+ potential coordinate in the predicted direction. The
+ potential-scaling coefficient is measured by the TEP-H0 Step 44
+ redshift-only WLS regression in $H_0$ space at
+ $\kappa_{\rm Cep} = (1.275 \pm 0.370) \times 10^6$ mag
+ ($3.44\sigma$ at $\sigma_v = 150$ km/s, correct sign), across
+ the redshift-distance block ($N = 33$). The joint multi-block
+ likelihood combining the redshift-distance ($N = 33$), TRGB
+ differential ($N = 18$), and geometric anchor ($N = 2$) blocks
+ returns $\kappa_{\rm Cep} = (0.665 \pm 0.362) \times 10^6$ mag
+ ($1.83\sigma$), serving as a consistency check.
 </p>
 
 <p>
-    <em>Third: the full-sample mean is consistent in sign.</em> In
-    the full CF4 registered sample:
+ <em>Third: the full-sample mean is consistent in sign.</em> In
+ the full CF4 registered sample:
 </p>
 
 <div class="equation">
-    \begin{equation}
-    \Delta\mu = -0.080 \pm 0.024\ {\rm mag}\quad(3.30\sigma\ {\rm unweighted})
-        \end{equation}
+ \begin{equation}
+ \Delta\mu = -0.080 \pm 0.024\ {\rm mag}\quad(3.30\sigma\ {\rm unweighted})
+ \end{equation}
 </div>
 
 <p>
-    The mixed-pipeline mean is consistent in sign with the TEP
-    prediction but contaminated by zero-point differences between
-    Cepheid reductions (SH0ES vs. Key Project). A four-variant
-    audit (Section 5.4) shows that the R22-matched subset
-    ($N=6$) gives $-0.009 \pm 0.044$ mag, consistent with Tully et
-    al.'s published $-0.023 \pm 0.022$. The Xi regression (Section
-    5.5) is compatible with the full-sample offset being a constant
-    pipeline zero-point; a statistically significant potential-dependent
-    slope is not detected. The directional and
-    potential-scaling signals are the relevant observables; the
-    mixed-pipeline mean is not used for amplitude claims.
+ The mixed-pipeline mean is consistent in sign with the TEP
+ prediction but contaminated by zero-point differences between
+ Cepheid reductions (SH0ES vs. Key Project). A four-variant
+ audit (Section 5.4) shows that the R22-matched subset
+ ($N=6$) gives $-0.009 \pm 0.044$ mag, consistent with Tully et
+ al.'s published $-0.023 \pm 0.022$. The Xi regression (Section
+ 5.5) is compatible with the full-sample offset being a constant
+ pipeline zero-point; a statistically significant potential-dependent
+ slope is not detected. The directional and
+ potential-scaling signals are the relevant observables; the
+ mixed-pipeline mean is not used for amplitude claims.
 </p>
 
 <p>
-    The full sample is listed in Table 3, sorted by distance. The
-    offset is not driven by one or two dwarf outliers: it is present
-    across the full distance range from 0.5 to 21 Mpc, and the 5
-    galaxies with positive $\Delta\mu$ are distributed across
-    intermediate distances (3&ndash;13 Mpc) rather than concentrated at
-    any single regime. All 22 galaxies are drawn from the
-    CosmicFlows-4 individual-galaxy catalog (Tully et al. 2023),
-    with Cepheid and TRGB distance moduli measured independently. The
-    Cepheid calibrations in this sample are anchored to both NGC 4258
-    (maser-based) and the LMC (geometric); the mixed anchor basis
-    means the $-0.080$ mag offset cannot be attributed to a single
-    anchor zero-point error.
+ The full sample is listed in Table 3, sorted by distance. The
+ offset is not driven by one or two dwarf outliers: it is present
+ across the full distance range from 0.5 to 21 Mpc, and the 5
+ galaxies with positive $\Delta\mu$ are distributed across
+ intermediate distances (3&ndash;13 Mpc) rather than concentrated at
+ any single regime. All 22 galaxies are drawn from the
+ CosmicFlows-4 individual-galaxy catalog (Tully et al. 2023),
+ with Cepheid and TRGB distance moduli measured independently. The
+ Cepheid calibrations in this sample are anchored to both NGC 4258
+ (maser-based) and the LMC (geometric); the mixed anchor basis
+ means the $-0.080$ mag offset cannot be attributed to a single
+ anchor zero-point error.
 </p>
 
 <p>
-    The 16 non-R22 galaxies include well-established HST Key Project
-    Cepheid targets (M31, M33, NGC 300, NGC 55, NGC 925, IC 1613,
-    WLM, NGC 2403) with Cepheid distances from Freedman et al. (2001)
-    and other pre-SH0ES surveys — they are not low-quality data, but
-    independent Cepheid determinations from a different reduction
-    pipeline. The pipeline zero-point offset between these two
-    Cepheid sources is addressed by the hierarchical
-    pipeline-intercept regression in Section 5.5.
+ The 16 non-R22 galaxies include well-established HST Key Project
+ Cepheid targets (M31, M33, NGC 300, NGC 55, NGC 925, IC 1613,
+ WLM, NGC 2403) with Cepheid distances from Freedman et al. (2001)
+ and other pre-SH0ES surveys — they are not low-quality data, but
+ independent Cepheid determinations from a different reduction
+ pipeline. The pipeline zero-point offset between these two
+ Cepheid sources is addressed by the hierarchical
+ pipeline-intercept regression in Section 5.5.
 </p>
 
 <table class="data-table">
-    <caption>Table 3: Matched Cepheid–TRGB galaxy sample (CosmicFlows-4).
-    $\Delta\mu = \mu_{\rm Cep} - \mu_{\rm TRGB}$. Negative values
-    indicate Cepheid distances are shorter (TEP prediction). 17 of 22
-    galaxies show $\Delta\mu &lt; 0$ ($p = 0.0085$, $2.39\sigma$
-    one-sided sign test). The "R22" column flags galaxies whose sky
-    positions match Riess et al. (2022) SH0ES Cepheid hosts (NED
-    coordinates, 1 arcmin tolerance, excluding calibrators). The 16
-    unflagged galaxies have Cepheid distances from other HST surveys
-    (predominantly the Key Project, Freedman et al. 2001); they are
-    independent Cepheid determinations, not low-quality data.</caption>
-    <thead>
-        <tr>
-            <th>PGC</th>
-            <th>$d$ (Mpc)</th>
-            <th>$\mu_{\rm Cep}$</th>
-            <th>$\mu_{\rm TRGB}$</th>
-            <th>$\Delta\mu$</th>
-            <th>R22</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr><td>63616</td><td>0.5</td><td>23.297</td><td>23.530</td><td>$-0.233$</td><td></td></tr>
-        <tr><td>3844</td><td>0.7</td><td>24.260</td><td>24.340</td><td>$-0.080$</td><td></td></tr>
-        <tr><td>2557</td><td>0.7</td><td>24.397</td><td>24.530</td><td>$-0.133$</td><td></td></tr>
-        <tr><td>5818</td><td>0.9</td><td>24.606</td><td>24.800</td><td>$-0.194$</td><td></td></tr>
-        <tr><td>143</td><td>1.0</td><td>24.900</td><td>24.910</td><td>$-0.010$</td><td></td></tr>
-        <tr><td>3238</td><td>1.9</td><td>26.289</td><td>26.550</td><td>$-0.261$</td><td></td></tr>
-        <tr><td>1014</td><td>2.0</td><td>26.394</td><td>26.570</td><td>$-0.176$</td><td></td></tr>
-        <tr><td>21396</td><td>3.1</td><td>27.509</td><td>27.470</td><td>$+0.039$</td><td></td></tr>
-        <tr><td>73049</td><td>3.4</td><td>27.619</td><td>27.750</td><td>$-0.131$</td><td></td></tr>
-        <tr><td>2758</td><td>3.6</td><td>27.607</td><td>27.800</td><td>$-0.193$</td><td></td></tr>
-        <tr><td>45314</td><td>4.3</td><td>28.229</td><td>28.140</td><td>$+0.089$</td><td></td></tr>
-        <tr><td>50063</td><td>6.8</td><td>29.178</td><td>29.070</td><td>$+0.108$</td><td>Yes</td></tr>
-        <tr><td>39600</td><td>7.5</td><td>29.363</td><td>29.400</td><td>$-0.037$</td><td></td></tr>
-        <tr><td>9332</td><td>9.1</td><td>29.779</td><td>29.850</td><td>$-0.071$</td><td></td></tr>
-        <tr><td>32007</td><td>9.7</td><td>29.969</td><td>29.940</td><td>$+0.029$</td><td></td></tr>
-        <tr><td>34695</td><td>10.3</td><td>29.979</td><td>30.210</td><td>$-0.231$</td><td></td></tr>
-        <tr><td>32192</td><td>10.5</td><td>30.079</td><td>30.190</td><td>$-0.111$</td><td></td></tr>
-        <tr><td>51969</td><td>12.7</td><td>30.546</td><td>30.420</td><td>$+0.126$</td><td>Yes</td></tr>
-        <tr><td>40809</td><td>15.5</td><td>30.844</td><td>31.000</td><td>$-0.156$</td><td>Yes</td></tr>
-        <tr><td>13727</td><td>18.1</td><td>31.287</td><td>31.330</td><td>$-0.043$</td><td>Yes</td></tr>
-        <tr><td>13179</td><td>18.7</td><td>31.378</td><td>31.400</td><td>$-0.022$</td><td>Yes</td></tr>
-        <tr><td>37967</td><td>21.0</td><td>31.603</td><td>31.670</td><td>$-0.067$</td><td>Yes</td></tr>
-    </tbody>
+ <caption>Table 3: Matched Cepheid–TRGB galaxy sample (CosmicFlows-4).
+ $\Delta\mu = \mu_{\rm Cep} - \mu_{\rm TRGB}$. Negative values
+ indicate Cepheid distances are shorter (TEP prediction). 17 of 22
+ galaxies show $\Delta\mu &lt; 0$ ($p = 0.0085$, $2.39\sigma$
+ one-sided sign test). The "R22" column flags galaxies whose sky
+ positions match Riess et al. (2022) SH0ES Cepheid hosts (NED
+ coordinates, 1 arcmin tolerance, excluding calibrators). The 16
+ unflagged galaxies have Cepheid distances from other HST surveys
+ (predominantly the Key Project, Freedman et al. 2001); they are
+ independent Cepheid determinations, not low-quality data.</caption>
+ <thead>
+ <tr>
+ <th>PGC</th>
+ <th>$d$ (Mpc)</th>
+ <th>$\mu_{\rm Cep}$</th>
+ <th>$\mu_{\rm TRGB}$</th>
+ <th>$\Delta\mu$</th>
+ <th>R22</th>
+ </tr>
+ </thead>
+ <tbody>
+ <tr><td>63616</td><td>0.5</td><td>23.297</td><td>23.530</td><td>$-0.233$</td><td></td></tr>
+ <tr><td>3844</td><td>0.7</td><td>24.260</td><td>24.340</td><td>$-0.080$</td><td></td></tr>
+ <tr><td>2557</td><td>0.7</td><td>24.397</td><td>24.530</td><td>$-0.133$</td><td></td></tr>
+ <tr><td>5818</td><td>0.9</td><td>24.606</td><td>24.800</td><td>$-0.194$</td><td></td></tr>
+ <tr><td>143</td><td>1.0</td><td>24.900</td><td>24.910</td><td>$-0.010$</td><td></td></tr>
+ <tr><td>3238</td><td>1.9</td><td>26.289</td><td>26.550</td><td>$-0.261$</td><td></td></tr>
+ <tr><td>1014</td><td>2.0</td><td>26.394</td><td>26.570</td><td>$-0.176$</td><td></td></tr>
+ <tr><td>21396</td><td>3.1</td><td>27.509</td><td>27.470</td><td>$+0.039$</td><td></td></tr>
+ <tr><td>73049</td><td>3.4</td><td>27.619</td><td>27.750</td><td>$-0.131$</td><td></td></tr>
+ <tr><td>2758</td><td>3.6</td><td>27.607</td><td>27.800</td><td>$-0.193$</td><td></td></tr>
+ <tr><td>45314</td><td>4.3</td><td>28.229</td><td>28.140</td><td>$+0.089$</td><td></td></tr>
+ <tr><td>50063</td><td>6.8</td><td>29.178</td><td>29.070</td><td>$+0.108$</td><td>Yes</td></tr>
+ <tr><td>39600</td><td>7.5</td><td>29.363</td><td>29.400</td><td>$-0.037$</td><td></td></tr>
+ <tr><td>9332</td><td>9.1</td><td>29.779</td><td>29.850</td><td>$-0.071$</td><td></td></tr>
+ <tr><td>32007</td><td>9.7</td><td>29.969</td><td>29.940</td><td>$+0.029$</td><td></td></tr>
+ <tr><td>34695</td><td>10.3</td><td>29.979</td><td>30.210</td><td>$-0.231$</td><td></td></tr>
+ <tr><td>32192</td><td>10.5</td><td>30.079</td><td>30.190</td><td>$-0.111$</td><td></td></tr>
+ <tr><td>51969</td><td>12.7</td><td>30.546</td><td>30.420</td><td>$+0.126$</td><td>Yes</td></tr>
+ <tr><td>40809</td><td>15.5</td><td>30.844</td><td>31.000</td><td>$-0.156$</td><td>Yes</td></tr>
+ <tr><td>13727</td><td>18.1</td><td>31.287</td><td>31.330</td><td>$-0.043$</td><td>Yes</td></tr>
+ <tr><td>13179</td><td>18.7</td><td>31.378</td><td>31.400</td><td>$-0.022$</td><td>Yes</td></tr>
+ <tr><td>37967</td><td>21.0</td><td>31.603</td><td>31.670</td><td>$-0.067$</td><td>Yes</td></tr>
+ </tbody>
 </table>
 
 <p>
-    A cross-check using SN Ia versus Cepheid distances (37 galaxies with
-    both) yields $\Delta\mu = -0.105 \pm 0.020$ mag ($5.16\sigma$),
-    confirming at higher significance that SN Ia distances — which are
-    partly calibrated through Cepheids — inherit the same compression
-    signal. The SN Ia versus TRGB comparison (11 galaxies) shows a smaller
-    offset ($-0.093 \pm 0.056$ mag, $1.66\sigma$), consistent with the
-    SN Ia calibration being partially Cepheid-based and partially
-    independent. The Cepheid-TRGB divergence in CF4 ($3.30\sigma$, 22
-    galaxies) and the SN Ia-Cepheid divergence ($5.16\sigma$, 37
-    galaxies) provide complementary evidence that the Cepheid acoustic
-    clock bias is real and propagates into any distance indicator that
-    uses Cepheids in its calibration chain. The four-variant
-    audit (Section 5.4) shows that the CF4 Cepheid–TRGB mean is
-    dataset/reduction dependent in amplitude; the directional signal
-    is stable across the provenance variants, while the
-    potential-scaling regression is reduction- and
-    screening-dependent; the pre-specified and independent screened
-    analyses have the TEP-predicted negative sign.
+ A cross-check using SN Ia versus Cepheid distances (37 galaxies with
+ both) yields $\Delta\mu = -0.105 \pm 0.020$ mag ($5.16\sigma$),
+ confirming at higher significance that SN Ia distances — which are
+ partly calibrated through Cepheids — inherit the same compression
+ signal. The SN Ia versus TRGB comparison (11 galaxies) shows a smaller
+ offset ($-0.093 \pm 0.056$ mag, $1.66\sigma$), consistent with the
+ SN Ia calibration being partially Cepheid-based and partially
+ independent. The Cepheid-TRGB divergence in CF4 ($3.30\sigma$, 22
+ galaxies) and the SN Ia-Cepheid divergence ($5.16\sigma$, 37
+ galaxies) provide complementary evidence that the Cepheid acoustic
+ clock bias is real and propagates into any distance indicator that
+ uses Cepheids in its calibration chain. The four-variant
+ audit (Section 5.4) shows that the CF4 Cepheid–TRGB mean is
+ dataset/reduction dependent in amplitude; the directional signal
+ is stable across the provenance variants, while the
+ potential-scaling regression is reduction- and
+ screening-dependent; the pre-specified and independent screened
+ analyses have the TEP-predicted negative sign.
 </p>
 
 <p>
-    The full 22-galaxy sample with $\Delta\mu$, $X_i$, screening
-    factor $S_{\rm total}$, $v_{\rm rot}$, pipeline flag, and sign is
-    released as a machine-readable CSV at
-    <code>results/outputs/step_36_22galaxy_table.csv</code>.
+ The full 22-galaxy sample with $\Delta\mu$, $X_i$, screening
+ factor $S_{\rm total}$, $v_{\rm rot}$, pipeline flag, and sign is
+ released as a machine-readable CSV at
+ <code>results/outputs/step_36_22galaxy_table.csv</code>.
 </p>
 
 <p>
-    A note on systematics in the matched subsample ($N = 22$). The
-    $-0.080$ mag offset could in principle be affected by differential
-    metallicity corrections ($Z$-term), photometric extinction law
-    variations ($R_V$), or geometric anchor zero-point offsets (e.g.
-    LMC versus NGC 4258). However, the sign of the offset is robust: all
-    three indicators (Cepheid-TRGB, SN Ia-Cepheid, SN Ia-TRGB) point
-    in the same direction, and the $5.16\sigma$ SN Ia-Cepheid
-    cross-check (37 galaxies) provides a high-significance
-    calibration-chain propagation/closure check: it confirms that the
-    offset propagates along the expected calibration chain but is not
-    statistically independent of it. A full anchor-decoupled sensitivity
-    analysis (e.g. restricting to NGC 4258 maser-anchored Cepheids
-    only) is deferred to TEP-H0 (Paper 11), where the 37-host
-    endpoint likelihood provides the statistical power to decompose
-    anchor-dependent and anchor-independent contributions.
+ A note on systematics in the matched subsample ($N = 22$). The
+ $-0.080$ mag offset could in principle be affected by differential
+ metallicity corrections ($Z$-term), photometric extinction law
+ variations ($R_V$), or geometric anchor zero-point offsets (e.g.
+ LMC versus NGC 4258). However, the sign of the offset is robust: all
+ three indicators (Cepheid-TRGB, SN Ia-Cepheid, SN Ia-TRGB) point
+ in the same direction, and the $5.16\sigma$ SN Ia-Cepheid
+ cross-check (37 galaxies) provides a high-significance
+ calibration-chain propagation/closure check: it confirms that the
+ offset propagates along the expected calibration chain but is not
+ statistically independent of it. A full anchor-decoupled sensitivity
+ analysis (e.g. restricting to NGC 4258 maser-anchored Cepheids
+ only) is deferred to TEP-H0 (Paper 11), where the 37-host
+ endpoint likelihood provides the statistical power to decompose
+ anchor-dependent and anchor-independent contributions.
 </p>
 
 <h3>5.3 Consequence for the Bulk-Flow Anomaly</h3>
 
 <p>
-    The indicator-specific distance divergence has a direct consequence
-    for the bulk-flow anomaly: the Cepheid distance compression inflates
-    the $H_0$ used to compute peculiar velocities, introducing a
-    distance-dependent systematic shift into the velocity field. This
-    calibration sensitivity is quantified in Section 6, where it is
-    shown that the $4.6\sigma$ Watkins et al. (2023) bulk-flow excess may be partly
-    attributable to the Cepheid calibration bias rather than solely to
-    physical kinematic motion.
+ The indicator-specific distance divergence has a direct consequence
+ for the bulk-flow anomaly: the Cepheid distance compression inflates
+ the $H_0$ used to compute peculiar velocities, introducing a
+ distance-dependent systematic shift into the velocity field. This
+ calibration sensitivity is quantified in Section 6, where it is
+ shown that the $4.6\sigma$ Watkins et al. (2023) bulk-flow excess may be partly
+ attributable to the Cepheid calibration bias rather than solely to
+ physical kinematic motion.
 </p>
 
 <h3>5.4 Harmonized Zero-Point Audit</h3>
 
 <p>
-    The CF4 table2 readme (Note 4) states that DMceph and DMtrgb are
-    "after registration to a common scale with the MCMC analysis."
-    To verify this claim explicitly, a four-variant
-    audit was performed using R22 (Riess et al. 2022) membership as
-    an independent provenance criterion — not residual-based selection.
+ The CF4 table2 readme (Note 4) states that DMceph and DMtrgb are
+ "after registration to a common scale with the MCMC analysis."
+ To verify this claim explicitly, a four-variant
+ audit was performed using R22 (Riess et al. 2022) membership as
+ an independent provenance criterion — not residual-based selection.
 </p>
 
 <p>
-    <em>Variant A: R22-matched subset</em> ($N=6$):
-    $\Delta\mu = -0.009 \pm 0.044$ mag ($0.20\sigma$). These are the
-    CF4 galaxies whose sky positions match R22 Cepheid host galaxies
-    (NED coordinates, 1 arcmin tolerance), selected by provenance.
-    Tully et al. published $-0.023 \pm 0.022$ for $N=16$; the
-    R22-matched $N=6$ gives $-0.009$, consistent. An exact replication of
-    Tully-16 is not claimed (their sample list is not
-    identifiable from CF4 table2 alone).
+ <em>Variant A: R22-matched subset</em> ($N=6$):
+ $\Delta\mu = -0.009 \pm 0.044$ mag ($0.20\sigma$). These are the
+ CF4 galaxies whose sky positions match R22 Cepheid host galaxies
+ (NED coordinates, 1 arcmin tolerance), selected by provenance.
+ Tully et al. published $-0.023 \pm 0.022$ for $N=16$; the
+ R22-matched $N=6$ gives $-0.009$, consistent. An exact replication of
+ Tully-16 is not claimed (their sample list is not
+ identifiable from CF4 table2 alone).
 </p>
 
 <p>
-    <em>Variant B: CF4 registered 22</em> ($N=22$):
-    $\Delta\mu = -0.080 \pm 0.024$ mag ($3.30\sigma$ unweighted;
-    $-0.105 \pm 0.017$ weighted, $6.13\sigma$). All 22 CF4 galaxies
-    with both measurements. The offset is driven by 16 galaxies
-    whose Cepheid distances do not match any R22 published value
-    (mean $\Delta\mu = -0.107$ for non-R22 galaxies versus $-0.009$ for
-    R22-matched).
+ <em>Variant B: CF4 registered 22</em> ($N=22$):
+ $\Delta\mu = -0.080 \pm 0.024$ mag ($3.30\sigma$ unweighted;
+ $-0.105 \pm 0.017$ weighted, $6.13\sigma$). All 22 CF4 galaxies
+ with both measurements. The offset is driven by 16 galaxies
+ whose Cepheid distances do not match any R22 published value
+ (mean $\Delta\mu = -0.107$ for non-R22 galaxies versus $-0.009$ for
+ R22-matched).
 </p>
 
 <p>
-    <em>Variant C: R22 Cepheid $-$ CF4 TRGB</em> ($N=6$):
-    $\Delta\mu = -0.009 \pm 0.048$ mag ($0.19\sigma$). Same galaxies
-    as the R22-matched subset, but using externally published R22
-    Cepheid distances instead of the CF4 registered values.
+ <em>Variant C: R22 Cepheid $-$ CF4 TRGB</em> ($N=6$):
+ $\Delta\mu = -0.009 \pm 0.048$ mag ($0.19\sigma$). Same galaxies
+ as the R22-matched subset, but using externally published R22
+ Cepheid distances instead of the CF4 registered values.
 </p>
 
 <p>
-    <em>Variant D: R22 Cepheid $-$ Freedman et al. 2025 TRGB</em>
-    ($N=5$): $\Delta\mu = -0.030 \pm 0.049$ mag ($0.62\sigma$). Both
-    channels use externally published distances with a common NGC 4258
-    anchor.
+ <em>Variant D: R22 Cepheid $-$ Freedman et al. 2025 TRGB</em>
+ ($N=5$): $\Delta\mu = -0.030 \pm 0.049$ mag ($0.62\sigma$). Both
+ channels use externally published distances with a common NGC 4258
+ anchor.
 </p>
 
 <p>
-    All four variants agree on the sign ($\Delta\mu &lt; 0$), but the
-    significance is strongly dataset-dependent: $3.30\sigma$ in the
-    full CF4 sample but $0.20$–$0.62\sigma$ in the R22-matched
-    subsets. The $-0.080$ mag result is driven by 16 non-R22 galaxies
-    with Cepheid distances from non-SH0ES sources — predominantly
-    HST Key Project targets (Freedman et al. 2001) and other
-    pre-SH0ES Cepheid surveys. These are not low-quality data; they
-    are independent Cepheid determinations from a different reduction
-    pipeline. The offset is therefore <em>dataset/reduction
-    dependent</em> in amplitude: $-0.080$ mag in the full CF4
-    registered sample but $-0.009$ to $-0.030$ mag in the R22-matched
-    subsets. The <em>directional</em> sign (negative) is stable across
-    variants, while the Xi regression (Section 5.5) is compatible with
-    a constant zero-point rather than a potential-dependent TEP signal.
-    The R22-matched amplitudes match the physical magnitude
-    of the TEP-predicted acoustic clock bias for typical host
-    potentials ($\sim 0.02$&ndash;$0.05$ mag).
+ All four variants agree on the sign ($\Delta\mu &lt; 0$), but the
+ significance is strongly dataset-dependent: $3.30\sigma$ in the
+ full CF4 sample but $0.20$–$0.62\sigma$ in the R22-matched
+ subsets. The $-0.080$ mag result is driven by 16 non-R22 galaxies
+ with Cepheid distances from non-SH0ES sources — predominantly
+ HST Key Project targets (Freedman et al. 2001) and other
+ pre-SH0ES Cepheid surveys. These are not low-quality data; they
+ are independent Cepheid determinations from a different reduction
+ pipeline. The offset is therefore <em>dataset/reduction
+ dependent</em> in amplitude: $-0.080$ mag in the full CF4
+ registered sample but $-0.009$ to $-0.030$ mag in the R22-matched
+ subsets. The <em>directional</em> sign (negative) is stable across
+ variants, while the Xi regression (Section 5.5) is compatible with
+ a constant zero-point rather than a potential-dependent TEP signal.
+ The R22-matched amplitudes match the physical magnitude
+ of the TEP-predicted acoustic clock bias for typical host
+ potentials ($\sim 0.02$&ndash;$0.05$ mag).
 </p>
 
 <h3>5.5 Xi Regression: Potential-Scaling Diagnostic</h3>
 
 <p>
-    The sign test (Section 5.2) establishes that the Cepheid&ndash;TRGB
-    divergence is directional. The Xi regression tests whether the
-    divergence <em>is compatible with scaling with the TEP gravitational potential
-    coordinate</em>, providing a discriminating test between TEP
-    (slope $= -\kappa_{\rm Cep} \neq 0$) and a constant pipeline
-    offset (slope $= 0$).
+ The sign test (Section 5.2) establishes that the Cepheid&ndash;TRGB
+ divergence is directional. The Xi regression tests whether the
+ divergence <em>is compatible with scaling with the TEP gravitational potential
+ coordinate</em>, providing a discriminating test between TEP
+ (slope $= -\kappa_{\rm Cep} \neq 0$) and a constant pipeline
+ offset (slope $= 0$).
 </p>
 
 <p>
-    The TEP potential coordinate is
+ The TEP potential coordinate is
 </p>
 
 <div class="equation">
-    \begin{equation}
-    X_i = \frac{S_{\rm total}\,U_i - U_{\rm ref}}{c^2},
-        \end{equation}
+ \begin{equation}
+ X_i = \frac{S_{\rm total}\,U_i - U_{\rm ref}}{c^2},
+ \end{equation}
 </div>
 
 <p>
-    where $U_i = \sigma_{*,i}^2$ is the inner-potential stellar
-    dispersion at the Cepheid radii (the extended CF4/Pantheon+ samples
-    use the documented rotation proxy where inner dispersions are
-    unavailable), $S_{\rm total}$ is the full
-    TEP screening factor (group richness from the Tully 2015 2MRS
-    catalog) — the source-side, $\mathcal{S}_\Sigma$-class habitat
-    suppression of the host's potential contribution to the field
-    level; the probe-side clock-amplitude factor $\mathcal{S}_A$ is a
-    per-source constant absorbed into $\kappa_{\rm Cep}$ (Section 4.12,
-    Paper 11 &sect;2.3, Appendix C) — $U_{\rm ref} = \sigma_{\rm ref}^2$ with
-    $\sigma_{\rm ref} = 87.165$ km/s, and $c$ is the speed of light.
+ where $U_i = \sigma_{*,i}^2$ is the inner-potential stellar
+ dispersion at the Cepheid radii (the extended CF4/Pantheon+ samples
+ use the documented rotation proxy where inner dispersions are
+ unavailable), $S_{\rm total}$ is the full
+ TEP screening factor (group richness from the Tully 2015 2MRS
+ catalog) — the source-side, $\mathcal{S}_\Sigma$-class habitat
+ suppression of the host's potential contribution to the field
+ level; the probe-side clock-amplitude factor $\mathcal{S}_A$ is a
+ per-source constant absorbed into $\kappa_{\rm Cep}$ (Section 4.12,
+ Paper 11 &sect;2.3, Appendix C) — $U_{\rm ref} = \sigma_{\rm ref}^2$ with
+ $\sigma_{\rm ref} = 87.165$ km/s, and $c$ is the speed of light.
 </p>
 
 <p>
-    <em>Pre-specified analysis.</em> The screening factor is not a
-    free parameter fit to the CF4 data. It is inherited from the
-    TEP-H0 methodology (Step 03, Tully 2015 group catalog with
-    deterministic richness-based screening) and applied unchanged.
-    The pre-specified primary analysis is the screened regression on
-    the TEP-H0 raw data ($N = 18$), which uses a single consistent
-    Cepheid reduction pipeline (SH0ES). The CF4 regressions are
-    reported as independent cross-checks, not as the primary
-    detection. All six analytic-choice combinations are reported
-    below with equal weight for independent assessment.
+ <em>Pre-specified analysis.</em> The screening factor is not a
+ free parameter fit to the CF4 data. It is inherited from the
+ TEP-H0 methodology (Step 03, Tully 2015 group catalog with
+ deterministic richness-based screening) and applied unchanged.
+ The pre-specified primary analysis is the screened regression on
+ the TEP-H0 raw data ($N = 18$), which uses a single consistent
+ Cepheid reduction pipeline (SH0ES). The CF4 regressions are
+ reported as independent cross-checks, not as the primary
+ detection. All six analytic-choice combinations are reported
+ below with equal weight for independent assessment.
 </p>
 
 <p>
-    TEP predicts $\Delta\mu_{\rm obs} = -\kappa_{\rm Cep} \cdot X_i$,
-    where $\Delta\mu_{\rm obs} = \mu_{\rm Cep} - \mu_{\rm TRGB}$ is the
-    observed Cepheid-minus-TRGB offset and
-    $\kappa_{\rm Cep} = (1.275 \pm 0.370) \times 10^6$ mag from the
-    TEP-H0 Step 44 redshift-only WLS regression ($\sigma_v = 150$ km/s). The predicted slope
-    is therefore negative: $-1.28 \times 10^6$ mag. A constant
-    pipeline offset predicts slope $= 0$. Table 4 reports all six
-    dataset/screening combinations.
+ TEP predicts $\Delta\mu_{\rm obs} = -\kappa_{\rm Cep} \cdot X_i$,
+ where $\Delta\mu_{\rm obs} = \mu_{\rm Cep} - \mu_{\rm TRGB}$ is the
+ observed Cepheid-minus-TRGB offset and
+ $\kappa_{\rm Cep} = (1.275 \pm 0.370) \times 10^6$ mag from the
+ TEP-H0 Step 44 redshift-only WLS regression ($\sigma_v = 150$ km/s). The predicted slope
+ is therefore negative: $-1.28 \times 10^6$ mag. A constant
+ pipeline offset predicts slope $= 0$. Table 4 reports all six
+ dataset/screening combinations.
 </p>
 
 <p>
-    <em>Sign convention.</em> The correction
-    $\Delta\mu_{\rm corr} = +\kappa_{\rm Cep} \cdot X_i$ (Section 4.4)
-    is the amount added to the observed Cepheid modulus to recover the
-    true modulus; the observed offset
-    $\Delta\mu_{\rm obs} = -\kappa_{\rm Cep} \cdot X_i$ is the
-    Cepheid-minus-TRGB difference as measured. The two are related by
-    $\Delta\mu_{\rm corr} = -\Delta\mu_{\rm obs}$: Cepheid distances
-    are compressed ($\mu_{\rm Cep} &lt; \mu_{\rm TRGB}$ for $X_i > 0$),
-    so the observed offset is negative and the correction is positive.
-    Both conventions appear in this paper; each is labeled explicitly.
-</p>
-
-<table class="data-table">
-    <caption>Table 4: Xi regression results for all six
-    dataset/screening combinations. $\Delta\mu = \mu_{\rm Cep} -
-    \mu_{\rm TRGB}$. TEP predicts a negative slope ($= -\kappa_{\rm
-    Cep}$). No editorial labels are applied; the sign and
-    significance are reported as measured. The primary analysis
-    (row 1) is the TEP-H0 raw data with screening, specified in
-    TEP-H0 (Paper 11) prior to the CF4 cross-check reported here.
-    This is not independent pre-registration in the OSF sense — the
-    primary analysis and the $\kappa_{\rm Cep}$ fit share the same
-    author and overlapping host samples. The CF4 non-R22 subset
-    (row 3) provides the independent cross-check: it uses a
-    different data compilation and different Cepheid reductions.
-    The CF4 full sample (rows 5&ndash;6) is the largest sample but mixes
-    Cepheid reduction pipelines; the exclusion test in Table 4b
-    identifies the specific galaxies driving the R22 registration offset.
-    All six variants are reported without multiplicity correction; the regression yields a significance bounded by the small sample size ($&lt;2\sigma$). Every screened regression yields the TEP-predicted negative slope, including the full CF4 sample (rows 5&ndash;6) once consistent M101 central velocity dispersions are applied, with the hierarchical model confirming the negative slope across all specifications (Table 4b).</caption>
-    <thead>
-        <tr>
-            <th>Dataset</th>
-            <th>$N$</th>
-            <th>Screening</th>
-            <th>Slope (mag)</th>
-            <th>$\sigma$</th>
-            <th>Sign</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>TEP-H0 raw (pre-specified)</td>
-            <td>18</td>
-            <td>screened</td>
-            <td>$-1.47 \times 10^5 \pm 5.08 \times 10^5$</td>
-            <td>$0.29$</td>
-            <td>negative</td>
-        </tr>
-        <tr>
-            <td>TEP-H0 raw</td>
-            <td>18</td>
-            <td>weakly screened</td>
-            <td>$-1.91 \times 10^5 \pm 3.02 \times 10^5$</td>
-            <td>$0.63$</td>
-            <td>negative</td>
-        </tr>
-        <tr>
-            <td>CF4 non-R22</td>
-            <td>16</td>
-            <td>screened</td>
-            <td>$-6.92 \times 10^5 \pm 6.19 \times 10^5$</td>
-            <td>$1.12$</td>
-            <td>negative</td>
-        </tr>
-        <tr>
-            <td>CF4 non-R22</td>
-            <td>16</td>
-            <td>weakly screened</td>
-            <td>$+3.14 \times 10^4 \pm 3.04 \times 10^5$</td>
-            <td>$0.10$</td>
-            <td>positive</td>
-        </tr>
-        <tr>
-            <td>CF4 full</td>
-            <td>22</td>
-            <td>screened</td>
-            <td>$-3.99 \times 10^5 \pm 5.45 \times 10^5$</td>
-            <td>$0.73$</td>
-            <td>negative</td>
-        </tr>
-        <tr>
-            <td>CF4 full</td>
-            <td>22</td>
-            <td>weakly screened</td>
-            <td>$+1.42 \times 10^5 \pm 2.57 \times 10^5$</td>
-            <td>$0.55$</td>
-            <td>positive</td>
-        </tr>
-    </tbody>
-</table>
-
-<p>
-    Every screened regression in Table 4 yields the TEP-predicted negative
-    slope: the TEP-H0 raw data ($-1.47 \times 10^5 \pm 5.08 \times 10^5$ mag,
-    $0.29\sigma$), the independent CF4 non-R22 subset
-    ($-6.92 \times 10^5 \pm 6.19 \times 10^5$ mag, $1.12\sigma$, matching the
-    Paper 11 joint benchmark $-6.65 \times 10^5$ mag to $4\%$), the R22-matched
-    subset ($-1.26 \times 10^5 \pm 1.18 \times 10^6$ mag), and the full 22-galaxy
-    CF4 sample ($-3.99 \times 10^5 \pm 5.45 \times 10^5$ mag, $0.73\sigma$,
-    consistent with the Paper 11 joint benchmark at $0.49\sigma$). Crucially,
-    for the R22-matched hosts, pairing TEP-H0's Step 03 screening factors
-    with TEP-H0's canonical central velocity dispersions $\sigma_{\rm inferred}$
-    eliminates an earlier coordinate mismatch in which face-on M101
-    ($i \approx 18^\circ$, measured $\sigma_{\rm inferred} = 28.0$ km/s in
-    TEP-H0) had been assigned an inclination-deprojected HI rotation speed
-    $v_{\rm rot}/\sqrt{2} = 193.8$ km/s ($48\times$ larger in $\sigma^2$),
-    which had artificially placed M101 at $X_i = +3.28 \times 10^{-7}$ instead
-    of its true shallow-well coordinate $X_i = -3.30 \times 10^{-9}$. With
-    that coordinate consistency restored, the R22 and non-R22 subsamples have
-    statistically indistinguishable $X_i$ distributions (Welch $t = 0.17$,
-    $p = 0.87$).
-</p>
-
-<p>
-    <em>Sensitivity analysis.</em> While the CF4 table2 moduli are
-    registered to a common scale for all galaxies, the R22-matched subset
-    (6 galaxies) carries a systematic zero-point offset relative to the
-    non-R22 subset (mean $\Delta\mu = -0.009$ mag vs $-0.107$ mag). For
-    NGC 5643, the CF4 registration shifts the Cepheid modulus up by $+0.038$ mag
-    (relative to the R22 reduction) and the TRGB modulus by $-0.060$ mag
-    (relative to the Freedman et al. 2025 CCHP reduction), a differential shift
-    of $+0.098$ mag that inflates $\Delta\mu$ from $+0.028$ (raw) to $+0.126$
-    (registered). Accounting for this registration offset via a hierarchical
-    regression $\Delta\mu = \beta X_i + \gamma I_{\rm R22} + \alpha$ or
-    excluding M101 and NGC 5643 further sharpens the negative slope:
+ <em>Sign convention.</em> The correction
+ $\Delta\mu_{\rm corr} = +\kappa_{\rm Cep} \cdot X_i$ (Section 4.4)
+ is the amount added to the observed Cepheid modulus to recover the
+ true modulus; the observed offset
+ $\Delta\mu_{\rm obs} = -\kappa_{\rm Cep} \cdot X_i$ is the
+ Cepheid-minus-TRGB difference as measured. The two are related by
+ $\Delta\mu_{\rm corr} = -\Delta\mu_{\rm obs}$: Cepheid distances
+ are compressed ($\mu_{\rm Cep} &lt; \mu_{\rm TRGB}$ for $X_i > 0$),
+ so the observed offset is negative and the correction is positive.
+ Both conventions appear in this paper; each is labeled explicitly.
 </p>
 
 <table class="data-table">
-    <caption>Table 4b: Sensitivity analysis on the 22-galaxy CF4 sample
-    (Step 36). Every estimator — baseline screened, M101 + NGC 5643 excluded,
-    hierarchical with R22 pipeline-offset indicator, and Student-$t$ ($\nu=4$)
-    robust regression — returns the TEP-predicted negative sign, consistent
-    with the Paper 11 joint benchmark ($-6.65 \times 10^5$ mag) within
-    $0.2$&ndash;$0.5\sigma$.</caption>
-    <thead>
-        <tr>
-            <th>Analysis</th>
-            <th>$N$</th>
-            <th>Slope (mag)</th>
-            <th>$\sigma$</th>
-            <th>Sign</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>CF4 full, screened (baseline)</td>
-            <td>22</td>
-            <td>$-3.99 \times 10^5 \pm 5.45 \times 10^5$</td>
-            <td>$0.73$</td>
-            <td>negative</td>
-        </tr>
-        <tr>
-            <td>CF4 excl. M101 + NGC 5643, screened</td>
-            <td>20</td>
-            <td>$-4.50 \times 10^5 \pm 5.75 \times 10^5$</td>
-            <td>$0.78$</td>
-            <td>negative</td>
-        </tr>
-        <tr>
-            <td>Hierarchical ($\beta + \gamma \cdot \mathrm{R22}$), full</td>
-            <td>22</td>
-            <td>$-5.69 \times 10^5 \pm 5.48 \times 10^5$</td>
-            <td>$1.04$</td>
-            <td>negative</td>
-        </tr>
-        <tr>
-            <td>Hierarchical, excl. M101 + NGC 5643</td>
-            <td>20</td>
-            <td>$-5.57 \times 10^5 \pm 5.82 \times 10^5$</td>
-            <td>$0.96$</td>
-            <td>negative</td>
-        </tr>
-        <tr>
-            <td>Hierarchical Student-$t$ ($\nu=4$), full</td>
-            <td>22</td>
-            <td>$-4.58 \times 10^5 \pm 5.33 \times 10^5$</td>
-            <td>$0.86$</td>
-            <td>negative</td>
-        </tr>
-    </tbody>
+ <caption>Table 4: Xi regression results for all six
+ dataset/screening combinations. $\Delta\mu = \mu_{\rm Cep} -
+ \mu_{\rm TRGB}$. TEP predicts a negative slope ($= -\kappa_{\rm
+ Cep}$). No editorial labels are applied; the sign and
+ significance are reported as measured. The primary analysis
+ (row 1) is the TEP-H0 raw data with screening, specified in
+ TEP-H0 (Paper 11) prior to the CF4 cross-check reported here.
+ This is not independent pre-registration in the OSF sense — the
+ primary analysis and the $\kappa_{\rm Cep}$ fit share the same
+ author and overlapping host samples. The CF4 non-R22 subset
+ (row 3) provides the independent cross-check: it uses a
+ different data compilation and different Cepheid reductions.
+ The CF4 full sample (rows 5&ndash;6) is the largest sample but mixes
+ Cepheid reduction pipelines; the exclusion test in Table 4b
+ identifies the specific galaxies driving the R22 registration offset.
+ All six variants are reported without multiplicity correction; the regression yields a significance bounded by the small sample size ($&lt;2\sigma$). Every screened regression yields the TEP-predicted negative slope, including the full CF4 sample (rows 5&ndash;6) once consistent M101 central velocity dispersions are applied, with the hierarchical model confirming the negative slope across all specifications (Table 4b).</caption>
+ <thead>
+ <tr>
+ <th>Dataset</th>
+ <th>$N$</th>
+ <th>Screening</th>
+ <th>Slope (mag)</th>
+ <th>$\sigma$</th>
+ <th>Sign</th>
+ </tr>
+ </thead>
+ <tbody>
+ <tr>
+ <td>TEP-H0 raw (pre-specified)</td>
+ <td>18</td>
+ <td>screened</td>
+ <td>$-1.47 \times 10^5 \pm 5.08 \times 10^5$</td>
+ <td>$0.29$</td>
+ <td>negative</td>
+ </tr>
+ <tr>
+ <td>TEP-H0 raw</td>
+ <td>18</td>
+ <td>weakly screened</td>
+ <td>$-1.91 \times 10^5 \pm 3.02 \times 10^5$</td>
+ <td>$0.63$</td>
+ <td>negative</td>
+ </tr>
+ <tr>
+ <td>CF4 non-R22</td>
+ <td>16</td>
+ <td>screened</td>
+ <td>$-6.92 \times 10^5 \pm 6.19 \times 10^5$</td>
+ <td>$1.12$</td>
+ <td>negative</td>
+ </tr>
+ <tr>
+ <td>CF4 non-R22</td>
+ <td>16</td>
+ <td>weakly screened</td>
+ <td>$+3.14 \times 10^4 \pm 3.04 \times 10^5$</td>
+ <td>$0.10$</td>
+ <td>positive</td>
+ </tr>
+ <tr>
+ <td>CF4 full</td>
+ <td>22</td>
+ <td>screened</td>
+ <td>$-3.99 \times 10^5 \pm 5.45 \times 10^5$</td>
+ <td>$0.73$</td>
+ <td>negative</td>
+ </tr>
+ <tr>
+ <td>CF4 full</td>
+ <td>22</td>
+ <td>weakly screened</td>
+ <td>$+1.42 \times 10^5 \pm 2.57 \times 10^5$</td>
+ <td>$0.55$</td>
+ <td>positive</td>
+ </tr>
+ </tbody>
 </table>
 
 <p>
-    Across all five specifications in Table 4b, the fitted slope is negative
-    and spans $-3.99 \times 10^5$ to $-5.69 \times 10^5$ mag, with the
-    R22 registration offset detected at $\gamma = +0.145 \pm 0.051$ mag
-    ($2.87\sigma$ Gaussian; $+0.148 \pm 0.049$ mag, $3.03\sigma$ Student-$t$).
-    The hierarchical slope ($b_X = -5.69 \times 10^5 \pm 5.48 \times 10^5$ mag)
-    and the independent non-R22 screened slope
-    ($b_X = -6.92 \times 10^5 \pm 6.19 \times 10^5$ mag, $1.12\sigma$)
-    bracket the Paper 11 joint benchmark ($-6.65 \times 10^5$ mag) within
-    $0.17\sigma$ and $0.04\sigma$ respectively.
+ Every screened regression in Table 4 yields the TEP-predicted negative
+ slope: the TEP-H0 raw data ($-1.47 \times 10^5 \pm 5.08 \times 10^5$ mag,
+ $0.29\sigma$), the independent CF4 non-R22 subset
+ ($-6.92 \times 10^5 \pm 6.19 \times 10^5$ mag, $1.12\sigma$, matching the
+ Paper 11 joint benchmark $-6.65 \times 10^5$ mag to $4\%$), the R22-matched
+ subset ($-1.26 \times 10^5 \pm 1.18 \times 10^6$ mag), and the full 22-galaxy
+ CF4 sample ($-3.99 \times 10^5 \pm 5.45 \times 10^5$ mag, $0.73\sigma$,
+ consistent with the Paper 11 joint benchmark at $0.49\sigma$). Crucially,
+ for the R22-matched hosts, pairing TEP-H0's Step 03 screening factors
+ with TEP-H0's canonical central velocity dispersions $\sigma_{\rm inferred}$
+ eliminates an earlier coordinate mismatch in which face-on M101
+ ($i \approx 18^\circ$, measured $\sigma_{\rm inferred} = 28.0$ km/s in
+ TEP-H0) had been assigned an inclination-deprojected HI rotation speed
+ $v_{\rm rot}/\sqrt{2} = 193.8$ km/s ($48\times$ larger in $\sigma^2$),
+ which had artificially placed M101 at $X_i = +3.28 \times 10^{-7}$ instead
+ of its true shallow-well coordinate $X_i = -3.30 \times 10^{-9}$. With
+ that coordinate consistency restored, the R22 and non-R22 subsamples have
+ statistically indistinguishable $X_i$ distributions (Welch $t = 0.17$,
+ $p = 0.87$).
 </p>
 
 <p>
-    <em>Interpretation.</em> The simple regression is underpowered
-    ($N = 18$, $R^2 &lt; 0.01$): the TEP signal is a second-order
-    effect behind the constant pipeline offset. The proper detection
-    of the potential-scaling coefficient is the TEP-H0 Step 44
-    redshift-only WLS regression in $H_0$ space, which uses the
-    redshift-distance block ($N = 33$ Hubble-flow hosts) to achieve
-    $\kappa_{\rm Cep} = (1.275 \pm 0.370) \times 10^6$ mag
-    ($3.44\sigma$ at $\sigma_v = 150$ km/s, negative
-    slope as predicted). The joint multi-block likelihood combining
-    the redshift-distance ($N = 33$), TRGB differential
-    ($N = 18$ non-anchor calibrators), and geometric anchor
-    ($N = 2$ independent anchors) blocks returns
-    $\kappa_{\rm Cep} = (0.665 \pm 0.362) \times 10^6$ mag
-    ($1.83\sigma$). The Xi regression on the TEP-H0 raw data are
-    a consistency check on the same SH0ES host sample, not an
-    independent test. The CF4 non-R22 regression ($N = 16$,
-    screened) is the independent cross-check: it gives a negative
-    slope at $1.12\sigma$ ($-6.92 \times 10^5 \pm 6.19 \times 10^5$ mag), consistent in sign with the TEP
-    prediction, using data that does not overlap with the TEP-H0
-    sample.
+ <em>Sensitivity analysis.</em> While the CF4 table2 moduli are
+ registered to a common scale for all galaxies, the R22-matched subset
+ (6 galaxies) carries a systematic zero-point offset relative to the
+ non-R22 subset (mean $\Delta\mu = -0.009$ mag vs $-0.107$ mag). For
+ NGC 5643, the CF4 registration shifts the Cepheid modulus up by $+0.038$ mag
+ (relative to the R22 reduction) and the TRGB modulus by $-0.060$ mag
+ (relative to the Freedman et al. 2025 CCHP reduction), a differential shift
+ of $+0.098$ mag that inflates $\Delta\mu$ from $+0.028$ (raw) to $+0.126$
+ (registered). Accounting for this registration offset via a hierarchical
+ regression $\Delta\mu = \beta X_i + \gamma I_{\rm R22} + \alpha$ or
+ excluding M101 and NGC 5643 further sharpens the negative slope:
+</p>
+
+<table class="data-table">
+ <caption>Table 4b: Sensitivity analysis on the 22-galaxy CF4 sample
+ (Step 36). Every estimator — baseline screened, M101 + NGC 5643 excluded,
+ hierarchical with R22 pipeline-offset indicator, and Student-$t$ ($\nu=4$)
+ robust regression — returns the TEP-predicted negative sign, consistent
+ with the Paper 11 joint benchmark ($-6.65 \times 10^5$ mag) within
+ $0.2$&ndash;$0.5\sigma$.</caption>
+ <thead>
+ <tr>
+ <th>Analysis</th>
+ <th>$N$</th>
+ <th>Slope (mag)</th>
+ <th>$\sigma$</th>
+ <th>Sign</th>
+ </tr>
+ </thead>
+ <tbody>
+ <tr>
+ <td>CF4 full, screened (baseline)</td>
+ <td>22</td>
+ <td>$-3.99 \times 10^5 \pm 5.45 \times 10^5$</td>
+ <td>$0.73$</td>
+ <td>negative</td>
+ </tr>
+ <tr>
+ <td>CF4 excl. M101 + NGC 5643, screened</td>
+ <td>20</td>
+ <td>$-4.50 \times 10^5 \pm 5.75 \times 10^5$</td>
+ <td>$0.78$</td>
+ <td>negative</td>
+ </tr>
+ <tr>
+ <td>Hierarchical ($\beta + \gamma \cdot \mathrm{R22}$), full</td>
+ <td>22</td>
+ <td>$-5.69 \times 10^5 \pm 5.48 \times 10^5$</td>
+ <td>$1.04$</td>
+ <td>negative</td>
+ </tr>
+ <tr>
+ <td>Hierarchical, excl. M101 + NGC 5643</td>
+ <td>20</td>
+ <td>$-5.57 \times 10^5 \pm 5.82 \times 10^5$</td>
+ <td>$0.96$</td>
+ <td>negative</td>
+ </tr>
+ <tr>
+ <td>Hierarchical Student-$t$ ($\nu=4$), full</td>
+ <td>22</td>
+ <td>$-4.58 \times 10^5 \pm 5.33 \times 10^5$</td>
+ <td>$0.86$</td>
+ <td>negative</td>
+ </tr>
+ </tbody>
+</table>
+
+<p>
+ Across all five specifications in Table 4b, the fitted slope is negative
+ and spans $-3.99 \times 10^5$ to $-5.69 \times 10^5$ mag, with the
+ R22 registration offset detected at $\gamma = +0.145 \pm 0.051$ mag
+ ($2.87\sigma$ Gaussian; $+0.148 \pm 0.049$ mag, $3.03\sigma$ Student-$t$).
+ The hierarchical slope ($b_X = -5.69 \times 10^5 \pm 5.48 \times 10^5$ mag)
+ and the independent non-R22 screened slope
+ ($b_X = -6.92 \times 10^5 \pm 6.19 \times 10^5$ mag, $1.12\sigma$)
+ bracket the Paper 11 joint benchmark ($-6.65 \times 10^5$ mag) within
+ $0.17\sigma$ and $0.04\sigma$ respectively.
 </p>
 
 <p>
-    A consolidated sensitivity audit of every potential-scaling
-    test in the pipeline (<code>step_74_scaling_power_audit.json</code>) quantifies
-    this structure. Across all 10 potential-scaling and $X_i$-step tests in the
-    ledger, every single specification recovers the TEP-predicted sign
-    (10/10 favorable direction, 0 adverse, 0 mixture artifacts):
-    the CF4 pooled single-intercept regression ($-3.99 \times 10^5$ mag),
-    the CF4 two-intercept hierarchical model ($-5.69 \times 10^5$ mag, offset
-    $+0.145 \pm 0.051$ mag at $2.87\sigma$, $\mathrm{corr}(X_i, \mathrm{R22}) = 0.04$),
-    the CF4 R22-matched subset ($-1.26 \times 10^5$ mag),
-    the CF4 non-R22 subset ($-6.92 \times 10^5$ mag, $1.12\sigma$),
-    the TEP-H0 unregistered raw sample ($-1.47 \times 10^5$ mag),
-    the JWST NIRCam $\times$ R22 combination ($-3.36 \times 10^5$ mag raw;
-    $-5.10 \times 10^5$ mag filter-corrected),
-    the same-team MF2023 $VIH \times$ JWST-TRGB test (13/13 negative,
-    $p = 0.00012$, $3.67\sigma$ one-sided sign test, Pearson $r = -0.21$),
-    the same-team MF2023 band differential ($-2.01 \times 10^6$ mag, $3.68\sigma$
-    $\chi^2$-scaled; Bayesian hierarchical MCMC $-1.59 \times 10^6 \pm 7.76 \times 10^5$ mag, Step 51),
-    the Key Project cross-team band differential ($-3.52 \times 10^5$ mag),
-    and the measured-$V_{\rm rot}$ Hubble-flow SN Ia $X_i$-step ($+110.0 \pm 40.3$ mmag,
-    $2.73\sigma$ error-weighted; $+106.1 \pm 49.3$ mmag, $2.15\sigma$ mass-residualized).
+ <em>Interpretation.</em> The simple regression is underpowered
+ ($N = 18$, $R^2 &lt; 0.01$): the TEP signal is a second-order
+ effect behind the constant pipeline offset. The proper detection
+ of the potential-scaling coefficient is the TEP-H0 Step 44
+ redshift-only WLS regression in $H_0$ space, which uses the
+ redshift-distance block ($N = 33$ Hubble-flow hosts) to achieve
+ $\kappa_{\rm Cep} = (1.275 \pm 0.370) \times 10^6$ mag
+ ($3.44\sigma$ at $\sigma_v = 150$ km/s, negative
+ slope as predicted). The joint multi-block likelihood combining
+ the redshift-distance ($N = 33$), TRGB differential
+ ($N = 18$ non-anchor calibrators), and geometric anchor
+ ($N = 2$ independent anchors) blocks returns
+ $\kappa_{\rm Cep} = (0.665 \pm 0.362) \times 10^6$ mag
+ ($1.83\sigma$). The Xi regression on the TEP-H0 raw data are
+ a consistency check on the same SH0ES host sample, not an
+ independent test. The CF4 non-R22 regression ($N = 16$,
+ screened) is the independent cross-check: it gives a negative
+ slope at $1.12\sigma$ ($-6.92 \times 10^5 \pm 6.19 \times 10^5$ mag), consistent in sign with the TEP
+ prediction, using data that does not overlap with the TEP-H0
+ sample.
+</p>
+
+<p>
+ A consolidated sensitivity audit of every potential-scaling
+ test in the pipeline (<code>step_74_scaling_power_audit.json</code>) quantifies
+ this structure. Across all 10 potential-scaling and $X_i$-step tests in the
+ ledger, every single specification recovers the TEP-predicted sign
+ (10/10 favorable direction, 0 adverse, 0 mixture artifacts):
+ the CF4 pooled single-intercept regression ($-3.99 \times 10^5$ mag),
+ the CF4 two-intercept hierarchical model ($-5.69 \times 10^5$ mag, offset
+ $+0.145 \pm 0.051$ mag at $2.87\sigma$, $\mathrm{corr}(X_i, \mathrm{R22}) = 0.04$),
+ the CF4 R22-matched subset ($-1.26 \times 10^5$ mag),
+ the CF4 non-R22 subset ($-6.92 \times 10^5$ mag, $1.12\sigma$),
+ the TEP-H0 unregistered raw sample ($-1.47 \times 10^5$ mag),
+ the JWST NIRCam $\times$ R22 combination ($-3.36 \times 10^5$ mag raw;
+ $-5.10 \times 10^5$ mag filter-corrected),
+ the same-team MF2023 $VIH \times$ JWST-TRGB test (13/13 negative,
+ $p = 0.00012$, $3.67\sigma$ one-sided sign test, Pearson $r = -0.21$),
+ the same-team MF2023 band differential ($-2.01 \times 10^6$ mag, $3.68\sigma$
+ $\chi^2$-scaled; Bayesian hierarchical MCMC $-1.59 \times 10^6 \pm 7.76 \times 10^5$ mag, Step 51),
+ the Key Project cross-team band differential ($-3.52 \times 10^5$ mag),
+ and the measured-$V_{\rm rot}$ Hubble-flow SN Ia $X_i$-step ($+110.0 \pm 40.3$ mmag,
+ $2.73\sigma$ error-weighted; $+106.1 \pm 49.3$ mmag, $2.15\sigma$ mass-residualized).
 </p>

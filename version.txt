@@ -1,4 +1,4 @@
-v0.5 (Valencia) — 15 December 2026 — Standalone temporal-topology screening alignment and companion corpus synchronization
+v0.6 (Valencia) — 27 December 2026 — Unified reciprocal-metric alignment and equation formatting
 
-- Aligned environmental screening terminology across the void-versus-temporal-shear comparison with the unified multi-scale temporal-topology operator
-- Synchronized companion distance-ladder, cosmological-background, and discordant-pair reference versions across the corpus
+- Updated pipeline reproducibility documentation, clarified the canonical sigma = 1 reciprocal-metric shorthand and local disk screening linkage, and aligned references with Paper 0 (Jakarta) and Paper 11 (Kingston upon Hull).
+- Removed residual draft phrasing and standardized equation boxing, multi-line alignment, and sequential numbering.

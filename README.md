@@ -5,8 +5,8 @@
 ![TEP-VOID: Cosmological Voids vs Temporal Shear](site/public/image.webp)
 
 **Author:** Matthew Lukin Smawfield  
-**Version:** v0.5 (Valencia)  
-**First published:** 29 August 2026 · **Last updated:** 15 December 2026
+**Version:** v0.6 (Valencia)  
+**First published:** 29 August 2026 · **Last updated:** 27 December 2026
 **Status:** Preprint  
 **DOI:** [10.5281/zenodo.22150139](https://doi.org/10.5281/zenodo.22150139)  
 **Website:** [https://mlsmawfield.com/tep/void/](https://mlsmawfield.com/tep/void/)  
@@ -40,7 +40,7 @@ The current findings, numerical results and comparison assumptions are reported 
 
 ## Pipeline Structure
 
-The pipeline (48 registered steps) falsifies the void model and tests the two-channel
+The pipeline (50 registered steps) falsifies the void model and tests the two-channel
 TEP calibration framework. The full step register is documented in `scripts/README.md`;
 the summary below highlights the main manuscript blocks.
 
@@ -81,10 +81,10 @@ TEP-VOID/
 │   ├── components/                 # HTML section files (edit these)
 │   ├── public/                     # Static assets
 │   └── dist/                       # Built site (generated)
-├── scripts/steps/                  # Reproducible analysis pipeline (48 registered steps)
+├── scripts/steps/                  # Reproducible analysis pipeline (50 registered steps)
 ├── core/                           # Shared TEP framework modules
 ├── scripts/                        # Utility scripts (PDF generation, etc.)
-├── G31-TEP-VOID-v0.5-Valencia.md   # Generated manuscript (built from site/components)
+├── G31-TEP-VOID-v0.6-Valencia.md   # Generated manuscript (built from site/components)
 └── VERSION.json                    # Version metadata
 ```
 
@@ -96,7 +96,7 @@ npm install
 npm run build
 ```
 
-The built site will be in `site/dist/`. The build also regenerates `G31-TEP-VOID-v0.5-Valencia.md` at the repository root.
+The built site will be in `site/dist/`. The build also regenerates `G31-TEP-VOID-v0.6-Valencia.md` at the repository root.
 
 ## Manuscript Editing
 
@@ -111,7 +111,7 @@ Edit `site/components/*.html` files only. The markdown and `site/dist/` files ar
   year         = {2026},
   doi          = {10.5281/zenodo.22150139},
   url          = {https://doi.org/10.5281/zenodo.22150139},
-  note         = {Preprint, Version 0.5 (Valencia)}
+  note         = {Preprint, Version 0.6 (Valencia)}
 }
 ```
 
